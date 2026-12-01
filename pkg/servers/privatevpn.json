@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "timestamp": 1793528507,
+  "timestamp": 1796158338,
   "servers": [
     {
       "vpn": "openvpn",
@@ -92,17 +92,6 @@
     },
     {
       "vpn": "openvpn",
-      "country": "Bulgaria",
-      "city": "Sofia",
-      "hostname": "bg-sof.pvdata.host",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "185.94.192.163"
-      ]
-    },
-    {
-      "vpn": "openvpn",
       "country": "Canada",
       "city": "Montreal",
       "hostname": "ca-mon.pvdata.host",
@@ -135,17 +124,6 @@
       "udp": true,
       "ips": [
         "71.19.251.26"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Chile",
-      "city": "Santiago",
-      "hostname": "cl-san.pvdata.host",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "216.241.14.227"
       ]
     },
     {
@@ -492,17 +470,6 @@
     },
     {
       "vpn": "openvpn",
-      "country": "Nigeria",
-      "city": "Lagos",
-      "hostname": "ng-lag.pvdata.host",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "23.248.172.173"
-      ]
-    },
-    {
-      "vpn": "openvpn",
       "country": "Norway",
       "city": "Oslo",
       "hostname": "no-osl.pvdata.host",
@@ -510,17 +477,6 @@
       "udp": true,
       "ips": [
         "91.205.186.26"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Panama",
-      "city": "Panama City",
-      "hostname": "pa-pan.pvdata.host",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "200.110.155.235"
       ]
     },
     {

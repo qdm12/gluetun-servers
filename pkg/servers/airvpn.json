@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": 1793528417,
+  "timestamp": 1796158289,
   "servers": [
     {
       "vpn": "wireguard",
@@ -5776,310 +5776,6 @@
       "udp": true,
       "ips": [
         "193.148.16.214"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Felis",
-      "hostname": "lv.ipv6.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "2a02:4840:2:226:fb67:aedb:24aa:1132"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Felis",
-      "hostname": "lv.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "46.183.217.98"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Felis",
-      "hostname": "lv3.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:226:cb2d:9bdf:4fc8:7f2"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Felis",
-      "hostname": "lv3.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "46.183.217.100"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Felis",
-      "hostname": "lv4.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:226:1f25:a667:d999:a795"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Felis",
-      "hostname": "lv4.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "46.183.217.101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Meissa",
-      "hostname": "lv.ipv6.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "2a02:4840:2:238:1899:59ea:5b22:45dc"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Meissa",
-      "hostname": "lv.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "109.248.148.242"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Meissa",
-      "hostname": "lv3.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:238:4cd3:f033:ece5:5b0a"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Meissa",
-      "hostname": "lv3.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "109.248.148.244"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Meissa",
-      "hostname": "lv4.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:238:ea40:7f5e:53c5:7b0"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Meissa",
-      "hostname": "lv4.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "109.248.148.245"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Phact",
-      "hostname": "lv.ipv6.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "2a02:4840:2:237:9487:5d:6cf8:e1a4"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Phact",
-      "hostname": "lv.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "46.183.218.146"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Phact",
-      "hostname": "lv3.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:237:a1fb:cb4e:7bc4:34d8"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Phact",
-      "hostname": "lv3.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "46.183.218.148"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Phact",
-      "hostname": "lv4.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:237:b6db:30d5:1d92:40fb"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Phact",
-      "hostname": "lv4.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "46.183.218.149"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Schedir",
-      "hostname": "lv.ipv6.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "2a02:4840:2:239:104f:d330:da5b:78f5"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Schedir",
-      "hostname": "lv.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "84.38.135.2"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Schedir",
-      "hostname": "lv3.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:239:5837:4b2:a15c:3e4c"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Schedir",
-      "hostname": "lv3.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "84.38.135.4"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Schedir",
-      "hostname": "lv4.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a02:4840:2:239:9ae5:7b53:15c3:eb06"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Latvia",
-      "region": "Europe",
-      "city": "Riga",
-      "server_name": "Schedir",
-      "hostname": "lv4.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "84.38.135.5"
       ]
     },
     {
@@ -12927,82 +12623,6 @@
       "country": "Singapore",
       "region": "Asia",
       "city": "Singapore",
-      "server_name": "Azelfafage",
-      "hostname": "sg.ipv6.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "2a0d:5600:21:37:4b46:4aee:4037:8698"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Singapore",
-      "region": "Asia",
-      "city": "Singapore",
-      "server_name": "Azelfafage",
-      "hostname": "sg.vpn.airdns.org",
-      "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
-      "ips": [
-        "146.70.149.66"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Singapore",
-      "region": "Asia",
-      "city": "Singapore",
-      "server_name": "Azelfafage",
-      "hostname": "sg3.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a0d:5600:21:37:15ad:2d10:c49d:cd79"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Singapore",
-      "region": "Asia",
-      "city": "Singapore",
-      "server_name": "Azelfafage",
-      "hostname": "sg3.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "146.70.149.68"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Singapore",
-      "region": "Asia",
-      "city": "Singapore",
-      "server_name": "Azelfafage",
-      "hostname": "sg4.ipv6.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "2a0d:5600:21:37:fef1:7efb:d3e5:770e"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Singapore",
-      "region": "Asia",
-      "city": "Singapore",
-      "server_name": "Azelfafage",
-      "hostname": "sg4.vpn.airdns.org",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "146.70.149.69"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Singapore",
-      "region": "Asia",
-      "city": "Singapore",
       "server_name": "Circinus",
       "hostname": "sg.ipv6.vpn.airdns.org",
       "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
@@ -14983,7 +14603,7 @@
       "hostname": "gb.ipv6.vpn.airdns.org",
       "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
       "ips": [
-        "2001:ac8:8b:80:3b57:a951:2683:9315"
+        "2001:ac8:21:59:7c85:6c1c:4d76:8b57"
       ]
     },
     {
@@ -15008,7 +14628,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "2001:ac8:8b:80:bf64:3ffc:edbc:e352"
+        "2001:ac8:21:59:4036:6ea2:ba23:3203"
       ]
     },
     {
@@ -15034,7 +14654,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "2001:ac8:8b:80:5f4:1251:e1cd:1fde"
+        "2001:ac8:21:59:4052:6314:986a:b637"
       ]
     },
     {
@@ -15059,7 +14679,7 @@
       "hostname": "gb.ipv6.vpn.airdns.org",
       "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
       "ips": [
-        "2001:ac8:8b:81:a152:479:ef18:c769"
+        "2001:ac8:21:60:9131:fd62:b520:44bf"
       ]
     },
     {
@@ -15084,7 +14704,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "2001:ac8:8b:81:2579:3c5c:4ad6:7080"
+        "2001:ac8:21:60:cecc:560c:f840:8598"
       ]
     },
     {
@@ -15110,7 +14730,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "2001:ac8:8b:81:99a7:7075:b61f:77ff"
+        "2001:ac8:21:60:5a48:85d7:7c2a:95fc"
       ]
     },
     {
@@ -15135,7 +14755,7 @@
       "hostname": "gb.ipv6.vpn.airdns.org",
       "wgpubkey": "PyLCXAQT8KkM4T+dUsOQfn+Ub3pGxfGlxkIApuig+hk=",
       "ips": [
-        "2001:ac8:8b:82:d232:36fb:cde7:23e3"
+        "2001:ac8:21:61:dc85:8e64:9505:66e8"
       ]
     },
     {
@@ -15160,7 +14780,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "2001:ac8:8b:82:a900:3cf4:5aea:bd50"
+        "2001:ac8:21:61:43fa:29ca:6092:1f57"
       ]
     },
     {
@@ -15186,7 +14806,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "2001:ac8:8b:82:f232:1f11:4225:ea6d"
+        "2001:ac8:21:61:8ae5:810f:6e64:dc95"
       ]
     },
     {

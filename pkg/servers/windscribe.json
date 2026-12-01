@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "timestamp": 1793528544,
+  "timestamp": 1796158372,
   "servers": [
     {
       "vpn": "openvpn",
@@ -782,6 +782,29 @@
       "wgpubkey": "w262TI0UyIg9pFunMiekVURYUuT/z4qXRor2Z7VcOn4=",
       "ips": [
         "23.169.224.5"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "region": "Canada East",
+      "city": "Halifax",
+      "hostname": "ca-034.whiskergalaxy.com",
+      "tcp": true,
+      "udp": true,
+      "x509": "yhz-386.windscribe.com",
+      "ips": [
+        "23.169.224.34",
+        "23.169.224.35"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "region": "Canada East",
+      "city": "Halifax",
+      "hostname": "ca-034.whiskergalaxy.com",
+      "wgpubkey": "w262TI0UyIg9pFunMiekVURYUuT/z4qXRor2Z7VcOn4=",
+      "ips": [
+        "23.169.224.36"
       ]
     },
     {
@@ -3272,52 +3295,6 @@
       "vpn": "openvpn",
       "region": "Latvia",
       "city": "Riga",
-      "hostname": "lv-013.whiskergalaxy.com",
-      "tcp": true,
-      "udp": true,
-      "x509": "rix-254.windscribe.com",
-      "ips": [
-        "109.248.147.66",
-        "109.248.147.67"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "region": "Latvia",
-      "city": "Riga",
-      "hostname": "lv-013.whiskergalaxy.com",
-      "wgpubkey": "hcn+JR0QAhhUVVRND5Djq35caGmBEGlcp4MX/xlm6HE=",
-      "ips": [
-        "109.248.147.68"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "region": "Latvia",
-      "city": "Riga",
-      "hostname": "lv-014.whiskergalaxy.com",
-      "tcp": true,
-      "udp": true,
-      "x509": "rix-254.windscribe.com",
-      "ips": [
-        "109.248.149.34",
-        "109.248.149.35"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "region": "Latvia",
-      "city": "Riga",
-      "hostname": "lv-014.whiskergalaxy.com",
-      "wgpubkey": "hcn+JR0QAhhUVVRND5Djq35caGmBEGlcp4MX/xlm6HE=",
-      "ips": [
-        "109.248.149.36"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "region": "Latvia",
-      "city": "Riga",
       "hostname": "lv-015.whiskergalaxy.com",
       "tcp": true,
       "udp": true,
@@ -4813,29 +4790,6 @@
       "vpn": "openvpn",
       "region": "South Africa",
       "city": "Johannesburg",
-      "hostname": "za-011.whiskergalaxy.com",
-      "tcp": true,
-      "udp": true,
-      "x509": "jnb-409.windscribe.com",
-      "ips": [
-        "213.139.10.46",
-        "213.139.10.47"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "region": "South Africa",
-      "city": "Johannesburg",
-      "hostname": "za-011.whiskergalaxy.com",
-      "wgpubkey": "YQMr8hKdHeoj5MMeVyUT5NeGshAbN2QmswaqHNrFjn4=",
-      "ips": [
-        "213.139.10.48"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "region": "South Africa",
-      "city": "Johannesburg",
       "hostname": "za-012.whiskergalaxy.com",
       "tcp": true,
       "udp": true,
@@ -4876,29 +4830,6 @@
       "wgpubkey": "4LAPQWjzxtuGHyHjij+ZiM3idLe3xY9IiYNFD/V9akM=",
       "ips": [
         "58.120.141.76"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "region": "South Korea",
-      "city": "Seoul",
-      "hostname": "kr-011.whiskergalaxy.com",
-      "tcp": true,
-      "udp": true,
-      "x509": "icn-362.windscribe.com",
-      "ips": [
-        "1.220.90.178",
-        "1.220.90.179"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "region": "South Korea",
-      "city": "Seoul",
-      "hostname": "kr-011.whiskergalaxy.com",
-      "wgpubkey": "rtk1/cMCEyJw9xgs6v0ef0rsk2bwi+sI/zgbo+gLkko=",
-      "ips": [
-        "1.220.90.180"
       ]
     },
     {
@@ -6331,6 +6262,29 @@
       "vpn": "openvpn",
       "region": "US East",
       "city": "Buffalo",
+      "hostname": "us-east-173.whiskergalaxy.com",
+      "tcp": true,
+      "udp": true,
+      "x509": "buf-281.windscribe.com",
+      "ips": [
+        "192.227.228.146",
+        "192.227.228.147"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "region": "US East",
+      "city": "Buffalo",
+      "hostname": "us-east-173.whiskergalaxy.com",
+      "wgpubkey": "z77o+FZ5AcTxTvkNyjLv69ZqaQtzFoS6UdtTK1eyoE8=",
+      "ips": [
+        "192.227.228.148"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "region": "US East",
+      "city": "Buffalo",
       "hostname": "us-east-174.whiskergalaxy.com",
       "tcp": true,
       "udp": true,
@@ -7268,29 +7222,6 @@
       "wgpubkey": "oIt9F8IfWqCvSQACrDcmfLPFrhn+RtG+Mr9/sd4VSSU=",
       "ips": [
         "198.37.119.83"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "region": "US West",
-      "city": "Honolulu",
-      "hostname": "us-west-088.whiskergalaxy.com",
-      "tcp": true,
-      "udp": true,
-      "x509": "hnl-445.windscribe.com",
-      "ips": [
-        "107.6.254.50",
-        "107.6.254.51"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "region": "US West",
-      "city": "Honolulu",
-      "hostname": "us-west-088.whiskergalaxy.com",
-      "wgpubkey": "8wNkhIbvTIXgiCCHdCsfxKuKhy/3v3clDYpooFvboAY=",
-      "ips": [
-        "107.6.254.52"
       ]
     },
     {
@@ -8239,7 +8170,7 @@
     {
       "vpn": "openvpn",
       "region": "United Kingdom",
-      "city": "Shamchester",
+      "city": "Manchester",
       "hostname": "uk-047.whiskergalaxy.com",
       "tcp": true,
       "udp": true,
@@ -8252,34 +8183,11 @@
     {
       "vpn": "wireguard",
       "region": "United Kingdom",
-      "city": "Shamchester",
+      "city": "Manchester",
       "hostname": "uk-047.whiskergalaxy.com",
       "wgpubkey": "5QeQQOWYo3vQlG7tLAC3Z7J/0LVtZzLDZKt5fSfnkE8=",
       "ips": [
         "84.233.178.35"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "region": "Uruguay",
-      "city": "Montevideo",
-      "hostname": "uy-001.whiskergalaxy.com",
-      "tcp": true,
-      "udp": true,
-      "x509": "mvd-469.windscribe.com",
-      "ips": [
-        "45.228.67.130",
-        "45.228.67.131"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "region": "Uruguay",
-      "city": "Montevideo",
-      "hostname": "uy-001.whiskergalaxy.com",
-      "wgpubkey": "clAmszZGVkxqrQdg68NMtATZWutMbPgvg8rloy03dVs=",
-      "ips": [
-        "45.228.67.132"
       ]
     },
     {
@@ -8303,29 +8211,6 @@
       "wgpubkey": "clAmszZGVkxqrQdg68NMtATZWutMbPgvg8rloy03dVs=",
       "ips": [
         "45.228.67.138"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "region": "Vietnam",
-      "city": "Hanoi",
-      "hostname": "vn-002.whiskergalaxy.com",
-      "tcp": true,
-      "udp": true,
-      "x509": "han-122.windscribe.com",
-      "ips": [
-        "103.9.79.185",
-        "103.9.79.186"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "region": "Vietnam",
-      "city": "Hanoi",
-      "hostname": "vn-002.whiskergalaxy.com",
-      "wgpubkey": "SxBT11IISNRou7thGo5A1QtaMjfzPIzZXDxdYEbDxhE=",
-      "ips": [
-        "103.9.79.187"
       ]
     },
     {
@@ -8372,6 +8257,29 @@
       "wgpubkey": "rNP550eJtM+bZV9KP+AK4QFveHTqgnLqq+pr7Nd/HHo=",
       "ips": [
         "160.187.148.142"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "region": "Vietnam",
+      "city": "Hanoi",
+      "hostname": "vn-006.whiskergalaxy.com",
+      "tcp": true,
+      "udp": true,
+      "x509": "han-485.windscribe.com",
+      "ips": [
+        "125.212.220.102",
+        "125.212.220.103"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "region": "Vietnam",
+      "city": "Hanoi",
+      "hostname": "vn-006.whiskergalaxy.com",
+      "wgpubkey": "YbIinasPeqMI+IXMi80hA03bsFppWcqfz69nkruR8ng=",
+      "ips": [
+        "125.212.220.104"
       ]
     }
   ]
