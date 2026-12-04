@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "timestamp": 1793528442,
+  "timestamp": 1796411507,
   "servers": [
     {
       "vpn": "wireguard",
@@ -187,11 +187,11 @@
       "country": "Australia",
       "city": "Perth",
       "isp": "hostuniversal",
-      "hostname": "au-per-wg-301",
-      "wgpubkey": "hQXsNk/9R2We0pzP1S9J3oNErEu2CyENlwTdmDUYFhg=",
+      "hostname": "au-per-wg-001",
+      "wgpubkey": "IUX8+21VQCeIwa1eLTcpottsIf2aDWFwBSyoZ6jn9C8=",
       "ips": [
-        "103.108.231.50",
-        "2404:f780:8:deb::a01f"
+        "158.173.123.2",
+        "2406:d501:f:dfe::f001"
       ]
     },
     {
@@ -199,11 +199,11 @@
       "country": "Australia",
       "city": "Perth",
       "isp": "hostuniversal",
-      "hostname": "au-per-wg-302",
-      "wgpubkey": "t3Ly8bBdF2gMHzT3d529bVLDw8Jd2/FFG9GXoBEx01g=",
+      "hostname": "au-per-wg-003",
+      "wgpubkey": "SiCa/5nX0KFwI7R+CR+HTCM3FhIxNt4Fx0a8l01KF04=",
       "ips": [
-        "103.108.231.66",
-        "2404:f780:8:dec::f001"
+        "158.173.123.161",
+        "2406:d501:f:e00::f001"
       ]
     },
     {
@@ -288,54 +288,6 @@
       "ips": [
         "103.136.147.197",
         "2a11:3:500::f301"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "isp": "HostRoyale",
-      "hostname": "au-syd-wg-301",
-      "wgpubkey": "bQIQLk9zVOZLEGJsQOMu0K3rCMc85gExkS/0b1tSVBk=",
-      "ips": [
-        "103.120.6.2",
-        "2a06:3040:18:210::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "isp": "HostRoyale",
-      "hostname": "au-syd-wg-302",
-      "wgpubkey": "6tTqSMUVPhaMsFFdphijwdura5RnNOzlz33Ekp1oCmc=",
-      "ips": [
-        "103.120.6.127",
-        "2a06:3040:18:210::f101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "isp": "HostRoyale",
-      "hostname": "au-syd-wg-303",
-      "wgpubkey": "RK/eoKsyX4fu7iJ9F5mTf07en/WgYOMAtPGivKTntlw=",
-      "ips": [
-        "103.141.60.2",
-        "2a06:3040:18:210::f201"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "isp": "HostRoyale",
-      "hostname": "au-syd-wg-304",
-      "wgpubkey": "gXZZhcHfOD7FtnwTw8APUnccwMTVQYDNs4bbjHGS3CI=",
-      "ips": [
-        "103.141.60.127",
-        "2a06:3040:18:210::f301"
       ]
     },
     {
@@ -940,18 +892,6 @@
     },
     {
       "vpn": "wireguard",
-      "country": "Cyprus",
-      "city": "Nicosia",
-      "isp": "HostRoyale",
-      "hostname": "cy-nic-wg-001",
-      "wgpubkey": "Ae9YcQjcQT+W8MU0EhKXx6KPWo6ticS1NI91e+Zy5GA=",
-      "ips": [
-        "195.47.194.131",
-        "2a06:3040:f:601::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
       "country": "Czech Republic",
       "city": "Prague",
       "isp": "M247",
@@ -1106,6 +1046,19 @@
       "city": "Helsinki",
       "isp": "Creanova",
       "owned": true,
+      "hostname": "fi-hel-wg-001",
+      "wgpubkey": "veLqpZazR9j/Ol2G8TfrO32yEhc1i543MCN8rpy1FBA=",
+      "ips": [
+        "185.204.1.203",
+        "2a0c:f040:0:2790::a01f"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Finland",
+      "city": "Helsinki",
+      "isp": "Creanova",
+      "owned": true,
       "hostname": "fi-hel-wg-002",
       "wgpubkey": "8BbP3GS01dGkN5ENk1Rgedxfd80friyVOABrdMgD3EY=",
       "ips": [
@@ -1176,69 +1129,6 @@
       "ips": [
         "193.138.7.197",
         "2a02:ed04:3581:4::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Finland",
-      "city": "Helsinki",
-      "isp": "31173",
-      "owned": true,
-      "hostname": "fi-hel-wg-201",
-      "wgpubkey": "u+Ir9bnz8PtwXoJGQXvCxz6a+1NChEbBIox8KdWarxk=",
-      "ips": [
-        "185.65.133.5",
-        "2a03:1b20:d:f011:1::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Finland",
-      "city": "Helsinki",
-      "isp": "31173",
-      "owned": true,
-      "hostname": "fi-hel-wg-202",
-      "wgpubkey": "hAbVKL5Q0285gJ28nMSfztw7/FXJb+cxiKD2NMgPpTM=",
-      "ips": [
-        "185.65.133.85",
-        "2a03:1b20:d:f011:2::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Finland",
-      "city": "Helsinki",
-      "isp": "31173",
-      "owned": true,
-      "hostname": "fi-hel-wg-203",
-      "wgpubkey": "Ck25URxG+bxlgfJVZ0A6wm7xddltSu5t1yig3CgKBDM=",
-      "ips": [
-        "185.65.133.165",
-        "2a03:1b20:d:f011:3::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "France",
-      "city": "Bordeaux",
-      "isp": "HostRoyale",
-      "hostname": "fr-bod-wg-001",
-      "wgpubkey": "y6dcYS7MPeApbLoWLahjku5w5cufnNkwHzj1iwDPpS0=",
-      "ips": [
-        "45.134.79.67",
-        "2a06:3040:4:610::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "France",
-      "city": "Bordeaux",
-      "isp": "HostRoyale",
-      "hostname": "fr-bod-wg-002",
-      "wgpubkey": "ZBOJ2w5DqG35T1zjV/F1UgrXkDhNxObnwdm2FUwyu2o=",
-      "ips": [
-        "45.134.79.97",
-        "2a06:3040:4:610::f101"
       ]
     },
     {
@@ -1554,19 +1444,6 @@
       "ips": [
         "185.209.196.74",
         "2a03:1b20:6:f011::f301"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "isp": "31173",
-      "owned": true,
-      "hostname": "de-fra-wg-005",
-      "wgpubkey": "tpobOO6t18CzHjOg0S3RlZJMxd2tz4+BnRYS7NrjTnM=",
-      "ips": [
-        "185.209.196.75",
-        "2a03:1b20:6:f011::f401"
       ]
     },
     {
@@ -1950,7 +1827,7 @@
       "city": "Milan",
       "isp": "M247",
       "hostname": "it-mil-wg-201",
-      "wgpubkey": "XHwDoIVZGoVfUYbfcPiRp1LhaOCDc0A3QrS72i3ztBw=",
+      "wgpubkey": "JAUrudFS+OPJ8QaFeQT9N2bySipgEE0jpQ7f8ww5pmY=",
       "ips": [
         "146.70.225.2",
         "2001:ac8:24:17::f001"
@@ -1962,10 +1839,22 @@
       "city": "Milan",
       "isp": "M247",
       "hostname": "it-mil-wg-202",
-      "wgpubkey": "y5raL0QZx2CpOozrL+Knmjj7nnly3JKatFnxynjXpE0=",
+      "wgpubkey": "O0KuklK9aUdxTm4B2D1BU2ntKKLwBWAL5MTgJvYSU3Q=",
       "ips": [
-        "146.70.225.66",
-        "2001:ac8:24:18::f001"
+        "146.70.225.130",
+        "2001:ac8:24:19::f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Italy",
+      "city": "Milan",
+      "isp": "M247",
+      "hostname": "it-mil-wg-203",
+      "wgpubkey": "NnGPBOc4YhwU0s9RAMrwVKFSqIBZUkgKqpX+oPlOo3s=",
+      "ips": [
+        "135.136.125.2",
+        "2001:ac8:24:1a::f001"
       ]
     },
     {
@@ -2041,6 +1930,32 @@
       "ips": [
         "138.199.21.239",
         "2a02:6ea0:d31c::a15f"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Japan",
+      "city": "Tokyo",
+      "isp": "xtom",
+      "owned": true,
+      "hostname": "jp-tyo-wg-101",
+      "wgpubkey": "6z28fUbtoFJxrJakAUgKEvv/NJ9fc7O79FsdE1tsMgY=",
+      "ips": [
+        "185.254.75.2",
+        "2403:fbc0:7000::1:f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Japan",
+      "city": "Tokyo",
+      "isp": "xtom",
+      "owned": true,
+      "hostname": "jp-tyo-wg-102",
+      "wgpubkey": "UGrwd9w3jg8dmz00gtbF8PtPDdjZ0SWFBKCXb5du2h8=",
+      "ips": [
+        "194.36.25.2",
+        "2403:fbc0:7000::2:f001"
       ]
     },
     {
@@ -2289,18 +2204,6 @@
       "ips": [
         "185.184.222.209",
         "2a07:d883:700:3::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "isp": "HostRoyale",
-      "hostname": "nl-ams-wg-402",
-      "wgpubkey": "7rNYKJj2iQ0K7j6ZdYHY4Gy/8bjRpgN/TG4N16nZExA=",
-      "ips": [
-        "62.101.160.3",
-        "2a06:3040:31:601::f101"
       ]
     },
     {
@@ -2627,18 +2530,6 @@
     },
     {
       "vpn": "wireguard",
-      "country": "Portugal",
-      "city": "Lisbon",
-      "isp": "HostRoyale",
-      "hostname": "pt-lis-wg-301",
-      "wgpubkey": "A2+7EIVBsq1jZlnx0AWb8xkoaTkkn8LRFwAl3Qb/xTc=",
-      "ips": [
-        "185.92.210.195",
-        "2a06:3040:0:1410::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
       "country": "Romania",
       "city": "Bucharest",
       "isp": "M247",
@@ -2682,7 +2573,7 @@
       "wgpubkey": "Orrce1127WpljZa+xKbF21zJkJ9wM1M3VJ5GJ/UsIDU=",
       "ips": [
         "146.70.193.2",
-        "2001:ac8:7d:37::a01f"
+        "2001:ac8:7d:37::f001"
       ]
     },
     {
@@ -2691,10 +2582,10 @@
       "city": "Belgrade",
       "isp": "M247",
       "hostname": "rs-beg-wg-102",
-      "wgpubkey": "35lawt+YUx10ELTFhZhg4/xzXRmjxCl/j1O4RK5d60M=",
+      "wgpubkey": "BJui1IV+a/KKCmwveV3y1o8Ay+Wkt36Nnjhek1f5hRA=",
       "ips": [
-        "146.70.193.66",
-        "2001:ac8:7d:38::a02f"
+        "146.70.193.130",
+        "2001:ac8:7d:38::f001"
       ]
     },
     {
@@ -2795,30 +2686,6 @@
     },
     {
       "vpn": "wireguard",
-      "country": "Slovenia",
-      "city": "Ljubljana",
-      "isp": "HostRoyale",
-      "hostname": "si-lju-wg-001",
-      "wgpubkey": "fXWKnogYH3IORGePtkyFg3r/56ZQGkF6hjdw2svhmw8=",
-      "ips": [
-        "93.115.0.3",
-        "2a06:3040:7:210::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Slovenia",
-      "city": "Ljubljana",
-      "isp": "HostRoyale",
-      "hostname": "si-lju-wg-002",
-      "wgpubkey": "HkPoWKRG/KV2C8afaaah9Jl5lYuvJo1loCaFadKDZVU=",
-      "ips": [
-        "93.115.0.33",
-        "2a06:3040:7:210::f101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
       "country": "South Africa",
       "city": "Johannesburg",
       "isp": "DataPacket",
@@ -2845,24 +2712,12 @@
       "vpn": "wireguard",
       "country": "Spain",
       "city": "Barcelona",
-      "isp": "HostRoyale",
-      "hostname": "es-bcn-wg-001",
-      "wgpubkey": "asbfbY0oP07dBdmVNDSuO3o5rbkGnR56PkXTGXO7YFg=",
+      "isp": "M247",
+      "hostname": "es-bcn-wg-101",
+      "wgpubkey": "gt7Aseim6plwp2WxHz+4UFOZLkz2LMj/g+ss0tMAIj8=",
       "ips": [
-        "185.188.61.195",
-        "2a06:3040:2:210::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Spain",
-      "city": "Barcelona",
-      "isp": "HostRoyale",
-      "hostname": "es-bcn-wg-002",
-      "wgpubkey": "SoTWu5Cf7JSfaPVftMrTVzeyICGc7oc+ODl6GfqzUHA=",
-      "ips": [
-        "185.188.61.225",
-        "2a06:3040:2:210::f101"
+        "146.70.22.130",
+        "2001:ac8:35:1::f001"
       ]
     },
     {
@@ -2871,10 +2726,22 @@
       "city": "Barcelona",
       "isp": "M247",
       "hostname": "es-bcn-wg-102",
-      "wgpubkey": "GqDjspXPQWM3V5nh1M9IhnxgiIwctvxuFyj73oYTRwo=",
+      "wgpubkey": "tTfcj6GfaWl8JK4XQkoi5Apqgi7XaP7+73hut/F1c3Y=",
       "ips": [
-        "185.253.99.98",
-        "2001:ac8:17:20::f101"
+        "135.136.126.2",
+        "2001:ac8:17:20::f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Spain",
+      "city": "Barcelona",
+      "isp": "M247",
+      "hostname": "es-bcn-wg-103",
+      "wgpubkey": "Tom+GYTekEBZZhYT1mUTkrRLrsyzwlN1Jwr9h5TBNx8=",
+      "ips": [
+        "135.136.126.130",
+        "2001:ac8:17:30::f001"
       ]
     },
     {
@@ -2935,30 +2802,6 @@
       "ips": [
         "135.136.4.130",
         "2001:ac8:23:86::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Spain",
-      "city": "Valencia",
-      "isp": "HostRoyale",
-      "hostname": "es-vlc-wg-001",
-      "wgpubkey": "aEObX8ThiHcN/Y40UqY8dXaGMJsVQUWhrEphbpuQRkw=",
-      "ips": [
-        "193.19.207.195",
-        "2a06:3040:3:210::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Spain",
-      "city": "Valencia",
-      "isp": "HostRoyale",
-      "hostname": "es-vlc-wg-002",
-      "wgpubkey": "JEDqyG7iGjy/rYsE/9H7y0Sz8Sl+KWYYUvkPG7NnCjk=",
-      "ips": [
-        "193.19.207.225",
-        "2a06:3040:3:210::f101"
       ]
     },
     {
@@ -3032,19 +2875,6 @@
       "city": "Gothenburg",
       "isp": "31173",
       "owned": true,
-      "hostname": "se-got-wg-006",
-      "wgpubkey": "dcSpHioI+TY37dbZcviFA/sxSUqmpECXRZIapwR8pVg=",
-      "ips": [
-        "185.209.199.7",
-        "2a03:1b20:5:f011:6::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Sweden",
-      "city": "Gothenburg",
-      "isp": "31173",
-      "owned": true,
       "hostname": "se-got-wg-007",
       "wgpubkey": "ywfkKYdoVAnjsSYW145ACtrw3DV8xTzFS1hlIO7QRD4=",
       "ips": [
@@ -3102,19 +2932,6 @@
       "ips": [
         "193.138.218.130",
         "2a03:1b20:1:f410:40::a04f"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Sweden",
-      "city": "Malmö",
-      "isp": "31173",
-      "owned": true,
-      "hostname": "se-mma-wg-005",
-      "wgpubkey": "qnJrQEf2JiDHMnMWFFxWz8I9NREockylVgYVE95s72s=",
-      "ips": [
-        "193.138.218.82",
-        "2a03:1b20:1:f410::a17f"
       ]
     },
     {
@@ -3626,30 +3443,6 @@
     {
       "vpn": "wireguard",
       "country": "UK",
-      "city": "Glasgow",
-      "isp": "HostRoyale",
-      "hostname": "gb-glw-wg-001",
-      "wgpubkey": "xCPSxGj0QVKC637D8HpRsUUCaSfgAF4ephG/CjhQ2kU=",
-      "ips": [
-        "185.201.188.3",
-        "2a06:3040:d:410::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "UK",
-      "city": "Glasgow",
-      "isp": "HostRoyale",
-      "hostname": "gb-glw-wg-002",
-      "wgpubkey": "tX+LKwiFvZhGtbuJq8e62+/vhogHNqdAdjHeoOlWqws=",
-      "ips": [
-        "185.201.188.33",
-        "2a06:3040:d:410::f101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "UK",
       "city": "London",
       "isp": "31173",
       "owned": true,
@@ -3926,42 +3719,6 @@
       "vpn": "wireguard",
       "country": "USA",
       "city": "Ashburn VA",
-      "isp": "HostRoyale",
-      "hostname": "us-qas-wg-201",
-      "wgpubkey": "no0QE15NRHLECYe/B976IH9mLn22QecYBbcYl3LZhD0=",
-      "ips": [
-        "103.81.230.3",
-        "2a01:4740:1::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Ashburn VA",
-      "isp": "HostRoyale",
-      "hostname": "us-qas-wg-203",
-      "wgpubkey": "tI5F6pIZMEf0aJUTG/I2ZvYkkJDJpOxVakObTLLmBAI=",
-      "ips": [
-        "103.81.231.3",
-        "2a01:4740:1::f201"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Ashburn VA",
-      "isp": "HostRoyale",
-      "hostname": "us-qas-wg-204",
-      "wgpubkey": "2bvhh22EcdV3MIuIJze47gD2KmXpplYrNbCjNff2ID8=",
-      "ips": [
-        "103.81.231.127",
-        "2a01:4740:1::f301"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Ashburn VA",
       "isp": "Tzulo",
       "hostname": "us-qas-wg-301",
       "wgpubkey": "WUF0hoTY+kiklSDjMt2Z9kuebB6L/xTm5LcdNbwnslk=",
@@ -4178,18 +3935,6 @@
       "vpn": "wireguard",
       "country": "USA",
       "city": "Boston MA",
-      "isp": "HostRoyale",
-      "hostname": "us-bos-wg-001",
-      "wgpubkey": "CsysTnZ0HvyYRjsKMPx60JIgy777JhD0h9WpbHbV83o=",
-      "ips": [
-        "43.225.189.131",
-        "2a06:3040:12:610::a01f"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Boston MA",
       "isp": "DataPacket",
       "hostname": "us-bos-wg-101",
       "wgpubkey": "oxJ2PIqrQOmS0uiyXvnxT64E1uZnjZDWPbP/+APToAE=",
@@ -4208,6 +3953,42 @@
       "ips": [
         "149.40.50.112",
         "2a02:6ea0:f901:1::a02f"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "USA",
+      "city": "Chicago IL",
+      "isp": "M247",
+      "hostname": "us-chi-wg-101",
+      "wgpubkey": "9A86/dLBUSAD6+n7EV25NdW0jDKZNA2kNgHZXlnuxEI=",
+      "ips": [
+        "135.136.54.2",
+        "2a0d:5600:144:30::f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "USA",
+      "city": "Chicago IL",
+      "isp": "M247",
+      "hostname": "us-chi-wg-102",
+      "wgpubkey": "QBco9d7PtNGAqZhlowbNAtRyT3/RSlNcsfl020AExRs=",
+      "ips": [
+        "135.136.54.130",
+        "2a0d:5600:144:31::f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "USA",
+      "city": "Chicago IL",
+      "isp": "M247",
+      "hostname": "us-chi-wg-103",
+      "wgpubkey": "31OnnQQnUTVWFWnk7FgmI5yYzy+S+ByQ4PpnHI8w8ng=",
+      "ips": [
+        "66.234.159.130",
+        "2a0d:5600:144:32::f001"
       ]
     },
     {
@@ -4442,42 +4223,6 @@
       "vpn": "wireguard",
       "country": "USA",
       "city": "Dallas TX",
-      "isp": "M247",
-      "hostname": "us-dal-wg-001",
-      "wgpubkey": "EAzbWMQXxJGsd8j2brhYerGB3t5cPOXqdIDFspDGSng=",
-      "ips": [
-        "146.70.211.66",
-        "2001:ac8:9a:76::1f"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Dallas TX",
-      "isp": "M247",
-      "hostname": "us-dal-wg-002",
-      "wgpubkey": "OYG1hxzz3kUGpVeGjx9DcCYreMO3S6tZN17iHUK+zDE=",
-      "ips": [
-        "146.70.211.2",
-        "2001:ac8:9a:75::2f"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Dallas TX",
-      "isp": "M247",
-      "hostname": "us-dal-wg-003",
-      "wgpubkey": "jn/i/ekJOkkRUdMj2I4ViUKd3d/LAdTQ+ICKmBy1tkM=",
-      "ips": [
-        "146.70.211.130",
-        "2001:ac8:9a:78::3f"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Dallas TX",
       "isp": "DataPacket",
       "hostname": "us-dal-wg-401",
       "wgpubkey": "xZsnCxFN7pOvx6YlTbi92copdsY5xgekTCp//VUMyhE=",
@@ -4508,54 +4253,6 @@
       "ips": [
         "37.19.200.130",
         "2a02:6ea0:d20c:1::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Dallas TX",
-      "isp": "HostRoyale",
-      "hostname": "us-dal-wg-601",
-      "wgpubkey": "353XrBhmW0VisDN/ztYLb7WwnxQUTnL9Ys5FBPUHHVw=",
-      "ips": [
-        "103.102.246.3",
-        "2a01:4740:2::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Dallas TX",
-      "isp": "HostRoyale",
-      "hostname": "us-dal-wg-602",
-      "wgpubkey": "Vm9kQsUFIGgNeb+NBrY0KZpW51dC84cAQWMY9eMa8Ho=",
-      "ips": [
-        "103.102.246.127",
-        "2a01:4740:2::f101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Dallas TX",
-      "isp": "HostRoyale",
-      "hostname": "us-dal-wg-603",
-      "wgpubkey": "Y5SK28yMGjcZVByWZkMb24KdmbmY07mDnwLN6817yEE=",
-      "ips": [
-        "103.102.247.3",
-        "2a01:4740:2::f201"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Dallas TX",
-      "isp": "HostRoyale",
-      "hostname": "us-dal-wg-604",
-      "wgpubkey": "7Wyh9lX1nIkKfIpwUywcSUVF8pOxP0c04EehfEeIWg4=",
-      "ips": [
-        "103.102.247.127",
-        "2a01:4740:2::f301"
       ]
     },
     {
@@ -4784,30 +4481,6 @@
       "ips": [
         "23.234.71.127",
         "2607:9000:2000:48::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Detroit MI",
-      "isp": "HostRoyale",
-      "hostname": "us-det-wg-001",
-      "wgpubkey": "+USmlxhnLmlNkDnBbu+rXwjUwa383e0ilYEqPkEkNHA=",
-      "ips": [
-        "185.141.119.131",
-        "2a06:3040:11:610::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Detroit MI",
-      "isp": "HostRoyale",
-      "hostname": "us-det-wg-002",
-      "wgpubkey": "cYqP1UqhOYuaj47e4jAbgL55h52L+ALjtML26OtBvFU=",
-      "ips": [
-        "185.141.119.161",
-        "2a06:3040:11:610::f101"
       ]
     },
     {
@@ -5115,18 +4788,6 @@
       "country": "USA",
       "city": "Los Angeles CA",
       "isp": "DataPacket",
-      "hostname": "us-lax-wg-201",
-      "wgpubkey": "xWobY7DWTL+vL1yD4NWwbQ3V4e8qz10Yz+EFdkIjq0Y=",
-      "ips": [
-        "169.150.203.2",
-        "2a02:6ea0:c859:1::a01f"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Los Angeles CA",
-      "isp": "DataPacket",
       "hostname": "us-lax-wg-202",
       "wgpubkey": "SDnciTlujuy2APFTkhzfq5X+LDi+lhfU38wI2HBCxxs=",
       "ips": [
@@ -5312,54 +4973,6 @@
       "ips": [
         "23.168.216.127",
         "2602:f99d::f101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Los Angeles CA",
-      "isp": "HostRoyale",
-      "hostname": "us-lax-wg-701",
-      "wgpubkey": "EM/33kdl9RiNOF5jvwtp/nfchPAD/sq7MJleg1bZikU=",
-      "ips": [
-        "103.251.26.3",
-        "2a01:4740:3::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Los Angeles CA",
-      "isp": "HostRoyale",
-      "hostname": "us-lax-wg-702",
-      "wgpubkey": "ddv7vosBlf396nOa79nWn6qXQu2LzezGXfNUDO3hAXQ=",
-      "ips": [
-        "103.251.26.127",
-        "2a01:4740:3::f101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Los Angeles CA",
-      "isp": "HostRoyale",
-      "hostname": "us-lax-wg-703",
-      "wgpubkey": "/FWUNK2WlEQbmwYaXuTzUmtshvIYvJnKWVnuqgzlfXw=",
-      "ips": [
-        "103.251.27.3",
-        "2a01:4740:3::f201"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Los Angeles CA",
-      "isp": "HostRoyale",
-      "hostname": "us-lax-wg-704",
-      "wgpubkey": "KPjr8jrGP3dVI+GbMq2LNc9eREW6EhGHndoSWHqakxE=",
-      "ips": [
-        "103.251.27.127",
-        "2a01:4740:3::f301"
       ]
     },
     {
@@ -5591,18 +5204,6 @@
       "ips": [
         "146.70.165.66",
         "2a0d:5600:24:2b7::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "New York NY",
-      "isp": "M247",
-      "hostname": "us-nyc-wg-601",
-      "wgpubkey": "OKyEPafS1lnUTWqtVeWElkTzcmkvLi9dncBHbSyFrH8=",
-      "ips": [
-        "146.70.185.2",
-        "2a0d:5600:24:136a::f001"
       ]
     },
     {
@@ -5860,6 +5461,45 @@
     {
       "vpn": "wireguard",
       "country": "USA",
+      "city": "Portland OR",
+      "isp": "xtom",
+      "owned": true,
+      "hostname": "us-pdx-wg-001",
+      "wgpubkey": "dpR6taod8OqVzuDdUozmYrKcXVJmOR1PWHRvPjq1WSo=",
+      "ips": [
+        "23.167.56.2",
+        "2602:f9cb::1:f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "USA",
+      "city": "Portland OR",
+      "isp": "xtom",
+      "owned": true,
+      "hostname": "us-pdx-wg-002",
+      "wgpubkey": "IjBtWfPTvIRgwfCEfyYza2RS01hbmEOx3DKLc2SMViQ=",
+      "ips": [
+        "23.166.200.3",
+        "2602:f9cb::2:f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "USA",
+      "city": "Portland OR",
+      "isp": "xtom",
+      "owned": true,
+      "hostname": "us-pdx-wg-003",
+      "wgpubkey": "Aaj6wj9KersMOSZS2vO/KM0gcin+CXqXBAWI+ODkDnE=",
+      "ips": [
+        "23.167.40.2",
+        "2602:f9cb::3:f001"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "USA",
       "city": "Raleigh NC",
       "isp": "Tzulo",
       "hostname": "us-rag-wg-201",
@@ -6035,30 +5675,6 @@
       "ips": [
         "23.234.115.127",
         "2607:9000:d00:9::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "San Francisco CA",
-      "isp": "HostRoyale",
-      "hostname": "us-sfo-wg-001",
-      "wgpubkey": "mf/nsPsUZZvssmD8IqZBYda/PoPyD3mZFKEf0NkyynY=",
-      "ips": [
-        "45.153.102.3",
-        "2a06:3040:9:610::f101"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "San Francisco CA",
-      "isp": "HostRoyale",
-      "hostname": "us-sfo-wg-002",
-      "wgpubkey": "sXWVQ/6I6Yj9fiA3yLqpLhnoq6qAVxkwRP7KirMRb3M=",
-      "ips": [
-        "194.126.179.3",
-        "2a06:3040:9:610::f201"
       ]
     },
     {
@@ -6350,30 +5966,6 @@
       "ips": [
         "23.234.83.127",
         "2607:9000:5000:38::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Secaucus NJ",
-      "isp": "HostRoyale",
-      "hostname": "us-uyk-wg-201",
-      "wgpubkey": "utm9eFUk8tH0j/dwKLJvlb6BRSfm3GZbomxr52ZDGn0=",
-      "ips": [
-        "104.36.50.3",
-        "2a06:3040:22:620::f001"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "USA",
-      "city": "Secaucus NJ",
-      "isp": "HostRoyale",
-      "hostname": "us-uyk-wg-202",
-      "wgpubkey": "8Rh2Qc+vXTREhJb/RfCcpXS13U9xSqy4Pnw4+Wwt7iE=",
-      "ips": [
-        "104.36.50.33",
-        "2a06:3040:22:620::f101"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "timestamp": 1777610241,
+  "timestamp": 1796411605,
   "servers": [
     {
       "vpn": "openvpn",
@@ -17,7 +17,7 @@
       "hostname": "ar1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "216.168.16.19"
+        "128.90.106.254"
       ]
     },
     {
@@ -80,7 +80,7 @@
       "hostname": "br1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "216.168.16.20"
+        "128.90.102.254"
       ]
     },
     {
@@ -98,7 +98,7 @@
       "hostname": "ca1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "128.90.34.33"
+        "128.90.43.254"
       ]
     },
     {
@@ -107,7 +107,7 @@
       "hostname": "co1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "216.168.16.21"
+        "128.90.108.254"
       ]
     },
     {
@@ -116,7 +116,7 @@
       "hostname": "cr1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "216.168.16.22"
+        "128.90.107.254"
       ]
     },
     {
@@ -152,7 +152,7 @@
       "hostname": "sv1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "128.90.34.20"
+        "128.90.117.254"
       ]
     },
     {
@@ -341,7 +341,7 @@
       "hostname": "mx1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "128.90.34.23"
+        "128.90.109.254"
       ]
     },
     {
@@ -386,7 +386,7 @@
       "hostname": "pa1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "216.168.16.23"
+        "128.90.105.254"
       ]
     },
     {
@@ -548,7 +548,7 @@
       "hostname": "us3.vyprvpn.com",
       "udp": true,
       "ips": [
-        "128.90.34.27"
+        "208.91.64.254"
       ]
     },
     {
@@ -557,7 +557,7 @@
       "hostname": "us6.vyprvpn.com",
       "udp": true,
       "ips": [
-        "128.90.34.21"
+        "208.91.69.254"
       ]
     },
     {
@@ -575,7 +575,7 @@
       "hostname": "us4.vyprvpn.com",
       "udp": true,
       "ips": [
-        "216.168.16.18"
+        "69.167.7.254"
       ]
     },
     {
@@ -584,7 +584,7 @@
       "hostname": "us5.vyprvpn.com",
       "udp": true,
       "ips": [
-        "128.90.34.31"
+        "69.167.12.254"
       ]
     },
     {
@@ -647,7 +647,7 @@
       "hostname": "uy1.vyprvpn.com",
       "udp": true,
       "ips": [
-        "128.90.34.25"
+        "128.90.119.254"
       ]
     },
     {
