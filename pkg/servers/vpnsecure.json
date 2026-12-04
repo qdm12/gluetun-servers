@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": 1793528539,
+  "timestamp": 1796411600,
   "servers": [
     {
       "vpn": "openvpn",
@@ -31,7 +31,6 @@
       "hostname": "ca1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "167.114.145.160"
       ]
@@ -43,7 +42,6 @@
       "hostname": "ca2.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.79.117.214"
       ]
@@ -55,9 +53,19 @@
       "hostname": "ca3.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "167.114.145.52"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
+      "city": "Montréal",
+      "hostname": "ca4.isponeder.com",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "51.79.117.215"
       ]
     },
     {
@@ -67,7 +75,6 @@
       "hostname": "cz1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.77.92.182"
       ]
@@ -75,11 +82,9 @@
     {
       "vpn": "openvpn",
       "country": "France",
-      "city": "Roubaix",
       "hostname": "fr1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "217.182.66.152"
       ]
@@ -87,11 +92,9 @@
     {
       "vpn": "openvpn",
       "country": "France",
-      "city": "Roubaix",
       "hostname": "fr2.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.91.234.27"
       ]
@@ -99,11 +102,9 @@
     {
       "vpn": "openvpn",
       "country": "France",
-      "city": "Strasbourg",
       "hostname": "fr3.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "217.182.65.36"
       ]
@@ -111,37 +112,41 @@
     {
       "vpn": "openvpn",
       "country": "France",
-      "city": "Strasbourg",
       "hostname": "fr4.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.178.71.3"
       ]
     },
     {
       "vpn": "openvpn",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "hostname": "de2.isponeder.com",
+      "country": "France",
+      "hostname": "fr5.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "54.38.156.6"
+        "51.178.71.4"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "Germany",
-      "city": "Limburg",
       "hostname": "de1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "54.38.159.43"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Germany",
+      "hostname": "de2.isponeder.com",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "54.38.156.6"
       ]
     },
     {
@@ -173,7 +178,6 @@
       "hostname": "ie1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "185.224.197.164"
       ]
@@ -185,7 +189,6 @@
       "hostname": "ie2.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "185.224.199.37"
       ]
@@ -197,7 +200,6 @@
       "hostname": "ie3.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "185.224.196.102"
       ]
@@ -220,7 +222,6 @@
       "hostname": "it1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.75.158.45"
       ]
@@ -232,7 +233,6 @@
       "hostname": "it2.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "185.47.172.197"
       ]
@@ -255,7 +255,6 @@
       "hostname": "lt1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.38.118.127"
       ]
@@ -278,7 +277,6 @@
       "hostname": "nl1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.158.145.18"
       ]
@@ -290,7 +288,6 @@
       "hostname": "nl2.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.158.40.241"
       ]
@@ -302,7 +299,6 @@
       "hostname": "pl1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "57.128.239.13"
       ]
@@ -310,36 +306,21 @@
     {
       "vpn": "openvpn",
       "country": "Romania",
-      "city": "Bucharest",
-      "hostname": "ro2.isponeder.com",
-      "tcp": true,
-      "udp": true,
-      "premium": true,
-      "ips": [
-        "154.43.62.85"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Romania",
-      "city": "Voluntari",
       "hostname": "ro1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "154.43.62.84"
       ]
     },
     {
       "vpn": "openvpn",
-      "country": "Russia",
-      "city": "Saint Petersburg",
-      "hostname": "ru1.isponeder.com",
+      "country": "Romania",
+      "hostname": "ro2.isponeder.com",
       "tcp": true,
       "udp": true,
       "ips": [
-        "192.144.37.45"
+        "154.43.62.85"
       ]
     },
     {
@@ -349,7 +330,6 @@
       "hostname": "sg1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "216.107.138.209"
       ]
@@ -361,7 +341,6 @@
       "hostname": "es1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "51.77.89.153"
       ]
@@ -373,7 +352,6 @@
       "hostname": "es2.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "103.241.67.200"
       ]
@@ -407,7 +385,6 @@
       "hostname": "ua1.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "139.28.38.117"
       ]
@@ -419,7 +396,6 @@
       "hostname": "ua2.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "139.28.39.103"
       ]
@@ -427,18 +403,16 @@
     {
       "vpn": "openvpn",
       "country": "United Kingdom",
-      "city": "Bexleyheath",
-      "hostname": "gb3.isponeder.com",
+      "hostname": "gb1.isponeder.com",
       "tcp": true,
       "udp": true,
       "ips": [
-        "51.75.161.116"
+        "185.127.19.105"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United Kingdom",
-      "city": "Erith",
       "hostname": "gb2.isponeder.com",
       "tcp": true,
       "udp": true,
@@ -449,51 +423,26 @@
     {
       "vpn": "openvpn",
       "country": "United Kingdom",
-      "city": "London",
-      "hostname": "gb1.isponeder.com",
+      "hostname": "gb3.isponeder.com",
       "tcp": true,
       "udp": true,
       "ips": [
-        "185.127.19.105"
+        "51.75.161.116"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United Kingdom",
+      "hostname": "gb4.isponeder.com",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "51.195.174.150"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Florida",
-      "hostname": "us4.isponeder.com",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "23.95.79.18"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "United States",
-      "city": "Los Angeles",
-      "hostname": "us17.isponeder.com",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "23.95.72.31"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "United States",
-      "city": "Missouri",
-      "hostname": "us5.isponeder.com",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "109.104.152.183"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "United States",
-      "city": "New York",
       "hostname": "us1.isponeder.com",
       "tcp": true,
       "udp": true,
@@ -504,11 +453,9 @@
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Oregon",
       "hostname": "us10.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
         "147.135.108.27"
       ]
@@ -516,66 +463,76 @@
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Oregon",
-      "hostname": "us6.isponeder.com",
+      "hostname": "us11.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "15.204.80.70"
+        "15.204.172.7"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Oregon",
-      "hostname": "us7.isponeder.com",
+      "hostname": "us12.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "147.135.108.24"
+        "135.148.70.186"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Oregon",
-      "hostname": "us8.isponeder.com",
+      "hostname": "us13.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "147.135.108.25"
+        "135.148.70.187"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Oregon",
-      "hostname": "us9.isponeder.com",
+      "hostname": "us14.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "147.135.108.26"
+        "135.148.70.188"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Texas",
-      "hostname": "us3.isponeder.com",
+      "hostname": "us15.isponeder.com",
       "tcp": true,
       "udp": true,
       "ips": [
-        "172.245.237.100"
+        "135.148.70.189"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Utah",
+      "hostname": "us16.isponeder.com",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "135.148.70.190"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "hostname": "us17.isponeder.com",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "23.95.72.31"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
       "hostname": "us2.isponeder.com",
       "tcp": true,
       "udp": true,
@@ -586,73 +543,71 @@
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Virginia",
-      "hostname": "us11.isponeder.com",
+      "hostname": "us3.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "15.204.172.7"
+        "172.245.237.100"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Virginia",
-      "hostname": "us12.isponeder.com",
+      "hostname": "us4.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "135.148.70.186"
+        "23.95.79.18"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Virginia",
-      "hostname": "us13.isponeder.com",
+      "hostname": "us5.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "135.148.70.187"
+        "109.104.152.183"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Virginia",
-      "hostname": "us14.isponeder.com",
+      "hostname": "us6.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "135.148.70.188"
+        "15.204.80.70"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Virginia",
-      "hostname": "us15.isponeder.com",
+      "hostname": "us7.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "135.148.70.189"
+        "147.135.108.24"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United States",
-      "city": "Virginia",
-      "hostname": "us16.isponeder.com",
+      "hostname": "us8.isponeder.com",
       "tcp": true,
       "udp": true,
-      "premium": true,
       "ips": [
-        "135.148.70.190"
+        "147.135.108.25"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "hostname": "us9.isponeder.com",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "147.135.108.26"
       ]
     }
   ]

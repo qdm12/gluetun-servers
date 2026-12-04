@@ -1,6 +1,6 @@
 {
   "version": 6,
-  "timestamp": 1793528443,
+  "timestamp": 1796411508,
   "servers": [
     {
       "vpn": "openvpn",
@@ -20,16 +20,6 @@
       "udp": true,
       "ips": [
         "91.148.248.32"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Australia",
-      "city": "Sydney",
-      "hostname": "syd-012.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "85.12.5.128"
       ]
     },
     {
@@ -536,16 +526,6 @@
       "vpn": "openvpn",
       "country": "Japan",
       "city": "Tokyo",
-      "hostname": "nrt-011.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "85.12.4.192"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Japan",
-      "city": "Tokyo",
       "hostname": "nrt-012.vpn.privado.io",
       "udp": true,
       "ips": [
@@ -610,16 +590,6 @@
       "udp": true,
       "ips": [
         "85.12.5.192"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Mexico",
-      "city": "Mexico City",
-      "hostname": "mex-012.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "85.12.5.199"
       ]
     },
     {
@@ -770,16 +740,6 @@
       "udp": true,
       "ips": [
         "91.148.248.160"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Philippines",
-      "city": "Manila",
-      "hostname": "mnl-005.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "85.12.5.16"
       ]
     },
     {
@@ -1186,30 +1146,10 @@
       "vpn": "openvpn",
       "country": "USA",
       "city": "Dallas",
-      "hostname": "dfw-065.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "45.38.15.207"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "USA",
-      "city": "Dallas",
       "hostname": "dfw-067.vpn.privado.io",
       "udp": true,
       "ips": [
         "45.38.15.237"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "USA",
-      "city": "Denver",
-      "hostname": "den-017.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "45.38.15.4"
       ]
     },
     {
@@ -1246,16 +1186,6 @@
       "vpn": "openvpn",
       "country": "USA",
       "city": "Los Angeles",
-      "hostname": "devbuild06.philosphyhq.com",
-      "udp": true,
-      "ips": [
-        "81.171.62.10"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "USA",
-      "city": "Los Angeles",
       "hostname": "gw12.mechanicalmen.org",
       "udp": true,
       "ips": [
@@ -1270,16 +1200,6 @@
       "udp": true,
       "ips": [
         "45.38.18.130"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "USA",
-      "city": "Los Angeles",
-      "hostname": "lax-017.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "45.38.18.155"
       ]
     },
     {
@@ -1405,16 +1325,6 @@
     {
       "vpn": "openvpn",
       "country": "USA",
-      "city": "Portland",
-      "hostname": "pdx-034.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "45.38.15.158"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "USA",
       "city": "San Francisco",
       "hostname": "sfo-009.vpn.privado.io",
       "udp": true,
@@ -1430,16 +1340,6 @@
       "udp": true,
       "ips": [
         "45.38.18.19"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "USA",
-      "city": "San Jose",
-      "hostname": "sjc-008.vpn.privado.io",
-      "udp": true,
-      "ips": [
-        "45.38.18.32"
       ]
     },
     {

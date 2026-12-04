@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "timestamp": 1793528507,
+  "timestamp": 1796411567,
   "servers": [
     {
       "vpn": "openvpn",
@@ -28,22 +28,22 @@
       "vpn": "openvpn",
       "country": "Australia",
       "city": "Melbourne",
-      "hostname": "au-per.pvdata.host",
+      "hostname": "au-mel.pvdata.host",
       "tcp": true,
       "udp": true,
       "ips": [
-        "103.231.89.219"
+        "103.231.88.203"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "Australia",
       "city": "Perth",
-      "hostname": "au-mel.pvdata.host",
+      "hostname": "au-per.pvdata.host",
       "tcp": true,
       "udp": true,
       "ips": [
-        "103.231.88.203"
+        "103.231.89.219"
       ]
     },
     {
@@ -172,6 +172,17 @@
     },
     {
       "vpn": "openvpn",
+      "country": "Croatia",
+      "city": "Zagreb",
+      "hostname": "hr-zag.pvdata.host",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "85.10.56.127"
+      ]
+    },
+    {
+      "vpn": "openvpn",
       "country": "Cyprus",
       "city": "Limassol",
       "hostname": "cy-lim.pvdata.host",
@@ -278,6 +289,7 @@
     {
       "vpn": "openvpn",
       "country": "Hong Kong",
+      "city": "Hong Kong",
       "hostname": "hk-hon.pvdata.host",
       "tcp": true,
       "udp": true,
@@ -325,6 +337,18 @@
         "206.189.137.13",
         "206.189.139.234",
         "206.189.142.126"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "India",
+      "city": "Mumbai",
+      "hostname": "in-mum.pvdata.host",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "194.132.123.3",
+        "194.132.123.5"
       ]
     },
     {
@@ -397,6 +421,28 @@
       "ips": [
         "89.187.160.154",
         "89.187.161.142"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Korea",
+      "city": "Seoul",
+      "hostname": "kr-seo.pvdata.host",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "92.223.73.37"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Latvia",
+      "city": "Riga",
+      "hostname": "lv-rig.pvdata.host",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "217.199.103.164"
       ]
     },
     {
@@ -525,6 +571,17 @@
     },
     {
       "vpn": "openvpn",
+      "country": "Peru",
+      "city": "Lima",
+      "hostname": "pe-lim.pvdata.host",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "170.0.81.107"
+      ]
+    },
+    {
+      "vpn": "openvpn",
       "country": "Philippines",
       "city": "Manila",
       "hostname": "ph-man.pvdata.host",
@@ -562,7 +619,7 @@
     {
       "vpn": "openvpn",
       "country": "Romania",
-      "city": "Bucharest",
+      "city": "Bukarest",
       "hostname": "ro-buk.pvdata.host",
       "tcp": true,
       "udp": true,
@@ -584,6 +641,7 @@
     {
       "vpn": "openvpn",
       "country": "Singapore",
+      "city": "Singapore",
       "hostname": "sg-sin.pvdata.host",
       "tcp": true,
       "udp": true,
@@ -612,17 +670,6 @@
       "ips": [
         "129.232.185.115",
         "129.232.209.235"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "South Korea",
-      "city": "Seoul",
-      "hostname": "kr-seo.pvdata.host",
-      "tcp": true,
-      "udp": true,
-      "ips": [
-        "92.223.73.37"
       ]
     },
     {
@@ -692,7 +739,7 @@
     {
       "vpn": "openvpn",
       "country": "Switzerland",
-      "city": "Zurich",
+      "city": "Zürich",
       "hostname": "ch-zur.pvdata.host",
       "tcp": true,
       "udp": true,
@@ -786,7 +833,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Atlanta",
       "hostname": "us-atl.pvdata.host",
       "tcp": true,
@@ -798,7 +845,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Buffalo",
       "hostname": "us-buf.pvdata.host",
       "tcp": true,
@@ -810,7 +857,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Chicago",
       "hostname": "us-chi.pvdata.host",
       "tcp": true,
@@ -822,7 +869,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Dallas",
       "hostname": "us-dal.pvdata.host",
       "tcp": true,
@@ -833,7 +880,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Denver",
       "hostname": "us-den.pvdata.host",
       "tcp": true,
@@ -844,7 +891,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Las Vegas",
       "hostname": "us-las.pvdata.host",
       "tcp": true,
@@ -855,7 +902,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Los Angeles",
       "hostname": "us-los.pvdata.host",
       "tcp": true,
@@ -867,7 +914,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Miami",
       "hostname": "us-mia.pvdata.host",
       "tcp": true,
@@ -878,7 +925,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "New Jersey",
       "hostname": "us-jer.pvdata.host",
       "tcp": true,
@@ -889,7 +936,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "New York",
       "hostname": "us-nyc.pvdata.host",
       "tcp": true,
@@ -904,7 +951,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Phoenix",
       "hostname": "us-pho.pvdata.host",
       "tcp": true,
@@ -915,7 +962,7 @@
     },
     {
       "vpn": "openvpn",
-      "country": "United States of America",
+      "country": "United States",
       "city": "Seattle",
       "hostname": "us-sea.pvdata.host",
       "tcp": true,

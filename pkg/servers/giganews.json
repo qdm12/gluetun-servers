@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "timestamp": 1785990784,
+  "timestamp": 1796411504,
   "servers": [
     {
       "vpn": "openvpn",
@@ -17,7 +17,7 @@
       "hostname": "ar1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "216.168.16.35"
+        "128.90.106.253"
       ]
     },
     {
@@ -80,7 +80,7 @@
       "hostname": "br1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "216.168.16.33"
+        "128.90.102.253"
       ]
     },
     {
@@ -98,7 +98,7 @@
       "hostname": "ca1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "128.90.34.34"
+        "128.90.43.253"
       ]
     },
     {
@@ -107,7 +107,7 @@
       "hostname": "co1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "216.168.16.37"
+        "128.90.108.253"
       ]
     },
     {
@@ -116,7 +116,7 @@
       "hostname": "cr1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "216.168.16.39"
+        "128.90.107.253"
       ]
     },
     {
@@ -152,7 +152,7 @@
       "hostname": "sv1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "128.90.34.36"
+        "128.90.117.253"
       ]
     },
     {
@@ -341,7 +341,7 @@
       "hostname": "mx1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "128.90.34.24"
+        "128.90.109.253"
       ]
     },
     {
@@ -386,7 +386,7 @@
       "hostname": "pa1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "216.168.16.41"
+        "128.90.105.253"
       ]
     },
     {
@@ -548,7 +548,7 @@
       "hostname": "us3.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "128.90.34.28"
+        "208.91.64.253"
       ]
     },
     {
@@ -557,7 +557,7 @@
       "hostname": "us6.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "128.90.34.22"
+        "208.91.69.253"
       ]
     },
     {
@@ -575,7 +575,7 @@
       "hostname": "us4.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "216.168.16.31"
+        "69.167.7.253"
       ]
     },
     {
@@ -584,7 +584,7 @@
       "hostname": "us5.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "128.90.34.32"
+        "69.167.12.253"
       ]
     },
     {
@@ -647,7 +647,7 @@
       "hostname": "uy1.vpn.giganews.com",
       "udp": true,
       "ips": [
-        "128.90.34.26"
+        "128.90.119.253"
       ]
     },
     {

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "timestamp": 1793528434,
+  "timestamp": 1796411501,
   "servers": [
     {
       "vpn": "openvpn",
@@ -1162,7 +1162,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "140.174.186.98"
+        "108.181.132.105"
       ]
     },
     {
@@ -1172,7 +1172,7 @@
       "hostname": "us-ash.jumptoserver.com",
       "wgpubkey": "658QxufMbjOTmB61Z7f+c7Rjg7oqWLnepTalqBERjF0=",
       "ips": [
-        "140.174.186.98"
+        "108.181.132.105"
       ]
     },
     {
@@ -1245,7 +1245,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "140.174.186.99"
+        "108.181.132.105"
       ]
     },
     {
@@ -1255,7 +1255,7 @@
       "hostname": "us-ash-stream.jumptoserver.com",
       "wgpubkey": "658QxufMbjOTmB61Z7f+c7Rjg7oqWLnepTalqBERjF0=",
       "ips": [
-        "140.174.186.99"
+        "108.181.132.105"
       ]
     },
     {
@@ -1350,7 +1350,7 @@
       "tcp": true,
       "udp": true,
       "ips": [
-        "107.175.82.198"
+        "107.175.82.212"
       ]
     },
     {
@@ -1360,7 +1360,7 @@
       "hostname": "us-se.jumptoserver.com",
       "wgpubkey": "658QxufMbjOTmB61Z7f+c7Rjg7oqWLnepTalqBERjF0=",
       "ips": [
-        "107.175.82.198"
+        "107.175.82.212"
       ]
     },
     {
