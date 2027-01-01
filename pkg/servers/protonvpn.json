@@ -1,6 +1,6 @@
 {
   "version": 4,
-  "timestamp": 1796411572,
+  "timestamp": 1798800951,
   "servers": [
     {
       "vpn": "openvpn",
@@ -459,7 +459,7 @@
       "vpn": "openvpn",
       "country": "Argentina",
       "city": "Buenos Aires",
-      "server_name": "CH-AR#2",
+      "server_name": "CH-AR#1",
       "hostname": "node-ar-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -472,7 +472,7 @@
       "vpn": "wireguard",
       "country": "Argentina",
       "city": "Buenos Aires",
-      "server_name": "CH-AR#2",
+      "server_name": "CH-AR#1",
       "hostname": "node-ar-04.protonvpn.net",
       "wgpubkey": "pPR96SBtq9grARK6XDm5WI3XP1d8Le19Jl/HA9p7o00=",
       "secure_core": true,
@@ -647,6 +647,31 @@
     {
       "vpn": "openvpn",
       "country": "Australia",
+      "city": "Adelaide",
+      "server_name": "CH-AU#1",
+      "hostname": "node-au-15.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.211"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Australia",
+      "city": "Adelaide",
+      "server_name": "CH-AU#1",
+      "hostname": "node-au-15.protonvpn.net",
+      "wgpubkey": "cyTFQG65skA/WgLJyt+WCvj2Y2i0wB+snKe0gWGd+Xo=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.211"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Australia",
       "city": "Brisbane",
       "server_name": "AU#166",
       "hostname": "node-au-18.protonvpn.net",
@@ -752,31 +777,6 @@
       "port_forward": true,
       "ips": [
         "103.216.220.162"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Australia",
-      "city": "Brisbane",
-      "server_name": "SE-AU#6",
-      "hostname": "node-au-29.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.156.184"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Brisbane",
-      "server_name": "SE-AU#6",
-      "hostname": "node-au-29.protonvpn.net",
-      "wgpubkey": "rX/BhEJ5/rBv6amC3UZjJb92Un6CA6Psd8S1jj3diwc=",
-      "secure_core": true,
-      "ips": [
-        "185.159.156.184"
       ]
     },
     {
@@ -1003,25 +1003,50 @@
       "vpn": "openvpn",
       "country": "Australia",
       "city": "Perth",
-      "server_name": "IS-AU#2",
-      "hostname": "node-au-13.protonvpn.net",
+      "server_name": "IS-AU#6",
+      "hostname": "node-au-24.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.158.205"
+        "185.159.158.24"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Australia",
       "city": "Perth",
-      "server_name": "IS-AU#2",
-      "hostname": "node-au-13.protonvpn.net",
-      "wgpubkey": "mfJQLevPV800jb6E+dqgIZ8fjMfej5h0bBp9n/xuZRg=",
+      "server_name": "IS-AU#6",
+      "hostname": "node-au-24.protonvpn.net",
+      "wgpubkey": "esnV9MghD7mavVF32bvKc4xrgOyZ5AmwPny7EJnL2WU=",
       "secure_core": true,
       "ips": [
-        "185.159.158.205"
+        "185.159.158.24"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Australia",
+      "city": "Perth",
+      "server_name": "SE-AU#3",
+      "hostname": "node-au-23.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.181"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Australia",
+      "city": "Perth",
+      "server_name": "SE-AU#3",
+      "hostname": "node-au-23.protonvpn.net",
+      "wgpubkey": "Ax1/ZU94QiEthOT99R65suPaczvKMvvEdISUA/CO0W4=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.181"
       ]
     },
     {
@@ -1132,131 +1157,6 @@
       "ips": [
         "37.120.234.194",
         "2001:ac8:84:66::10"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-15.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.211"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-15.protonvpn.net",
-      "wgpubkey": "cyTFQG65skA/WgLJyt+WCvj2Y2i0wB+snKe0gWGd+Xo=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.211"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-16.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.212"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-16.protonvpn.net",
-      "wgpubkey": "22eXRgMiS/iVgGxxksbmlk1JDgFoV7RXPvGLuaCOPiY=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.212"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-17.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.252"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-17.protonvpn.net",
-      "wgpubkey": "JvLQppw/l3O+HUdx551RfhJy5eTSv2wZCEIgfBbOADE=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.252"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-19.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.253"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-19.protonvpn.net",
-      "wgpubkey": "hPKSC01LiQsP+1pzPm98CFZXqkESBuwqdmMe+4ujeEs=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.253"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-20.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.60"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Australia",
-      "city": "Sydney",
-      "server_name": "CH-AU#2",
-      "hostname": "node-au-20.protonvpn.net",
-      "wgpubkey": "Xmre1psA04kUzSUMuAq0QGQe3dqQBXOw8dzRCs6tYUs=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.60"
       ]
     },
     {
@@ -1433,7 +1333,32 @@
       "vpn": "openvpn",
       "country": "Austria",
       "city": "Vienna",
-      "server_name": "CH-AT#3",
+      "server_name": "CH-AT#2",
+      "hostname": "node-at-07.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "79.135.104.50"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Austria",
+      "city": "Vienna",
+      "server_name": "CH-AT#2",
+      "hostname": "node-at-07.protonvpn.net",
+      "wgpubkey": "zJ9EtguoeooUHMQa9G4GSBjCV+x+mGsBTbqPHNrzrFo=",
+      "secure_core": true,
+      "ips": [
+        "79.135.104.50"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Austria",
+      "city": "Vienna",
+      "server_name": "CH-AT#2",
       "hostname": "node-at-08.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -1446,12 +1371,37 @@
       "vpn": "wireguard",
       "country": "Austria",
       "city": "Vienna",
-      "server_name": "CH-AT#3",
+      "server_name": "CH-AT#2",
       "hostname": "node-at-08.protonvpn.net",
       "wgpubkey": "P1QvY9fC6v7kb2jI4jQMhHpMKHgKrMR1u/XFVezJ4ys=",
       "secure_core": true,
       "ips": [
         "79.135.104.92"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Austria",
+      "city": "Vienna",
+      "server_name": "CH-AT#2",
+      "hostname": "node-at-09.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.94"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Austria",
+      "city": "Vienna",
+      "server_name": "CH-AT#2",
+      "hostname": "node-at-09.protonvpn.net",
+      "wgpubkey": "D2G0wjy9kRvxjXJfLCA9zglgcwMvZFMhLG+NASSzQ1k=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.94"
       ]
     },
     {
@@ -1894,7 +1844,7 @@
       "vpn": "openvpn",
       "country": "Belgium",
       "city": "Brussels",
-      "server_name": "CH-BE#1",
+      "server_name": "CH-BE#2",
       "hostname": "node-be-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -1907,7 +1857,7 @@
       "vpn": "wireguard",
       "country": "Belgium",
       "city": "Brussels",
-      "server_name": "CH-BE#1",
+      "server_name": "CH-BE#2",
       "hostname": "node-be-04.protonvpn.net",
       "wgpubkey": "s4t00o/80zIqjUYTSpavg5kQ1lYRV7DXL1/yTG67JQI=",
       "secure_core": true,
@@ -1969,7 +1919,7 @@
       "vpn": "openvpn",
       "country": "Belgium",
       "city": "Brussels",
-      "server_name": "SE-BE#2",
+      "server_name": "SE-BE#1",
       "hostname": "node-be-06.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -1982,7 +1932,7 @@
       "vpn": "wireguard",
       "country": "Belgium",
       "city": "Brussels",
-      "server_name": "SE-BE#2",
+      "server_name": "SE-BE#1",
       "hostname": "node-be-06.protonvpn.net",
       "wgpubkey": "J/ZzG0F1/adsnl//WNoHQVmUL+eJcYLFwdnHsYvbjC0=",
       "secure_core": true,
@@ -2100,25 +2050,25 @@
       "vpn": "openvpn",
       "country": "Bosnia and Herzegovina",
       "city": "Novi Travnik",
-      "server_name": "CH-BA#1",
+      "server_name": "CH-BA#3",
       "hostname": "node-ba-01.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "79.135.104.109"
+        "62.169.136.7"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Bosnia and Herzegovina",
       "city": "Novi Travnik",
-      "server_name": "CH-BA#1",
+      "server_name": "CH-BA#3",
       "hostname": "node-ba-01.protonvpn.net",
       "wgpubkey": "cvRImu6X+AUhQ5Vl/m2zlqrDwHF5gtRSPY0COPuEJVY=",
       "secure_core": true,
       "ips": [
-        "79.135.104.109"
+        "62.169.136.7"
       ]
     },
     {
@@ -2378,7 +2328,20 @@
       "vpn": "openvpn",
       "country": "Brazil",
       "city": "São Paulo",
-      "server_name": "CH-BR#1",
+      "server_name": "CH-BR#2",
+      "hostname": "node-br-05.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.8"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Brazil",
+      "city": "São Paulo",
+      "server_name": "CH-BR#2",
       "hostname": "node-br-05.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -2391,7 +2354,19 @@
       "vpn": "wireguard",
       "country": "Brazil",
       "city": "São Paulo",
-      "server_name": "CH-BR#1",
+      "server_name": "CH-BR#2",
+      "hostname": "node-br-05.protonvpn.net",
+      "wgpubkey": "C3LgiID8tKOhXsu4Tyu8NMz5/WOWZoeZAY41Bybp5gM=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.8"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Brazil",
+      "city": "São Paulo",
+      "server_name": "CH-BR#2",
       "hostname": "node-br-05.protonvpn.net",
       "wgpubkey": "C3LgiID8tKOhXsu4Tyu8NMz5/WOWZoeZAY41Bybp5gM=",
       "secure_core": true,
@@ -2403,7 +2378,7 @@
       "vpn": "openvpn",
       "country": "Brazil",
       "city": "São Paulo",
-      "server_name": "IS-BR#4",
+      "server_name": "IS-BR#1",
       "hostname": "node-br-06.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -2416,12 +2391,37 @@
       "vpn": "wireguard",
       "country": "Brazil",
       "city": "São Paulo",
-      "server_name": "IS-BR#4",
+      "server_name": "IS-BR#1",
       "hostname": "node-br-06.protonvpn.net",
       "wgpubkey": "uuIq8uVHFloPPDpl0dKcCiGmnSWARGpj6Wcy/XI+6z8=",
       "secure_core": true,
       "ips": [
         "185.159.158.239"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Brazil",
+      "city": "São Paulo",
+      "server_name": "IS-BR#1",
+      "hostname": "node-br-07b.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.158.238"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Brazil",
+      "city": "São Paulo",
+      "server_name": "IS-BR#1",
+      "hostname": "node-br-07b.protonvpn.net",
+      "wgpubkey": "ECpPKv2/sxck/VZIcVVk+0FZfZIe9PkXI1Lcpf9KODU=",
+      "secure_core": true,
+      "ips": [
+        "185.159.158.238"
       ]
     },
     {
@@ -2538,7 +2538,7 @@
       "vpn": "openvpn",
       "country": "Bulgaria",
       "city": "Sofia",
-      "server_name": "IS-BG#1",
+      "server_name": "IS-BG#2",
       "hostname": "node-bg-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -2551,7 +2551,7 @@
       "vpn": "wireguard",
       "country": "Bulgaria",
       "city": "Sofia",
-      "server_name": "IS-BG#1",
+      "server_name": "IS-BG#2",
       "hostname": "node-bg-03.protonvpn.net",
       "wgpubkey": "/LLFauwzrnrUWF8omsE9pFN+Zx6HzZsrni5N190NY2k=",
       "secure_core": true,
@@ -2715,6 +2715,141 @@
       "port_forward": true,
       "ips": [
         "74.118.126.36"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1263",
+      "hostname": "node-ca-85.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.227"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1263",
+      "hostname": "node-ca-85.protonvpn.net",
+      "wgpubkey": "Tzx7whEQbAjdNDUuE5lwxsm4lM9JAsQ13PSKlU6BNh4=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.227"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1293",
+      "hostname": "node-ca-83.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.229"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1293",
+      "hostname": "node-ca-83.protonvpn.net",
+      "wgpubkey": "xfIJ+/jgr+cwh5yCGFhDJeAK1oy5JBsC4fR2qlaFjBQ=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.229"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1323",
+      "hostname": "node-ca-81.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.231"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1323",
+      "hostname": "node-ca-81.protonvpn.net",
+      "wgpubkey": "FashaYe7PlIdRYjaSXNLDNWzrOzJcuiTurobm7VWi2s=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.231"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1353",
+      "hostname": "node-ca-84.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.228"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1353",
+      "hostname": "node-ca-84.protonvpn.net",
+      "wgpubkey": "7Y+P6r6J038xHV3g8PYD2qa0gZ1B992lhDnl1h4RIQs=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.228"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1383",
+      "hostname": "node-ca-82.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.230"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Canada",
+      "city": "Calgary",
+      "server_name": "CA#1383",
+      "hostname": "node-ca-82.protonvpn.net",
+      "wgpubkey": "t4YUk9ks6Jnut8LgeLkmiY/sYIcTWca49odlqlVjATc=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "109.204.35.230"
       ]
     },
     {
@@ -3107,31 +3242,6 @@
       "ips": [
         "195.242.214.130",
         "2a0d:5600:19:35::10"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Canada",
-      "city": "Montreal",
-      "server_name": "CH-CA#4",
-      "hostname": "node-ca-24.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.42"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Canada",
-      "city": "Montreal",
-      "server_name": "CH-CA#4",
-      "hostname": "node-ca-24.protonvpn.net",
-      "wgpubkey": "nLx6LJgXWOtnlKV65ruYMGjiw4DERImZGCpN3lolm1I=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.42"
       ]
     },
     {
@@ -3614,6 +3724,56 @@
     {
       "vpn": "openvpn",
       "country": "Canada",
+      "city": "Toronto",
+      "server_name": "CH-CA#10",
+      "hostname": "node-ca-52.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.189"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Canada",
+      "city": "Toronto",
+      "server_name": "CH-CA#10",
+      "hostname": "node-ca-52.protonvpn.net",
+      "wgpubkey": "MxhY9hLNO7dW/ecArU6SyziBzXDdllgglF0ndD2aEUU=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.189"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
+      "city": "Toronto",
+      "server_name": "SE-CA#3",
+      "hostname": "node-ca-37.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.142"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Canada",
+      "city": "Toronto",
+      "server_name": "SE-CA#3",
+      "hostname": "node-ca-37.protonvpn.net",
+      "wgpubkey": "SFesR+3u5/vyQGeaCSREjs4m2WznwFlWAQ9CE3QSnRg=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.142"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Canada",
       "city": "Vancouver",
       "server_name": "CA#1068",
       "hostname": "node-ca-53.protonvpn.net",
@@ -3895,31 +4055,6 @@
     },
     {
       "vpn": "openvpn",
-      "country": "Canada",
-      "city": "Vancouver",
-      "server_name": "SE-CA#2",
-      "hostname": "node-ca-14.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.156.179"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Canada",
-      "city": "Vancouver",
-      "server_name": "SE-CA#2",
-      "hostname": "node-ca-14.protonvpn.net",
-      "wgpubkey": "x20z9V3TUQIPRw1pVeay/Nfbj1a04AeHbZHIp44kc3o=",
-      "secure_core": true,
-      "ips": [
-        "185.159.156.179"
-      ]
-    },
-    {
-      "vpn": "openvpn",
       "country": "Chad",
       "city": "N'Djamena",
       "server_name": "TD#10",
@@ -4059,7 +4194,7 @@
       "vpn": "openvpn",
       "country": "Chile",
       "city": "Santiago",
-      "server_name": "IS-CL#2",
+      "server_name": "IS-CL#1",
       "hostname": "node-cl-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -4072,7 +4207,7 @@
       "vpn": "wireguard",
       "country": "Chile",
       "city": "Santiago",
-      "server_name": "IS-CL#2",
+      "server_name": "IS-CL#1",
       "hostname": "node-cl-04.protonvpn.net",
       "wgpubkey": "F7z+SRMw1d3o1lQbWObWN7GBbHeUZNCC+PCpPy+SOQ8=",
       "secure_core": true,
@@ -4113,7 +4248,7 @@
       "vpn": "openvpn",
       "country": "Colombia",
       "city": "Bogotá",
-      "server_name": "CH-CO#2",
+      "server_name": "CH-CO#1",
       "hostname": "node-co-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -4126,37 +4261,12 @@
       "vpn": "wireguard",
       "country": "Colombia",
       "city": "Bogotá",
-      "server_name": "CH-CO#2",
+      "server_name": "CH-CO#1",
       "hostname": "node-co-03.protonvpn.net",
       "wgpubkey": "Qm1zsNxnGphhEJHJzhjd4oVHrHLgDZop+6+audZiKVI=",
       "secure_core": true,
       "ips": [
         "62.169.136.149"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Colombia",
-      "city": "Bogotá",
-      "server_name": "CH-CO#2",
-      "hostname": "node-co-04.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.108"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Colombia",
-      "city": "Bogotá",
-      "server_name": "CH-CO#2",
-      "hostname": "node-co-04.protonvpn.net",
-      "wgpubkey": "tRxSbAjlLK6Xow6OpmJlGjREj2Autoy+m0z/v915yW8=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.108"
       ]
     },
     {
@@ -4724,7 +4834,7 @@
       "vpn": "openvpn",
       "country": "Cyprus",
       "city": "Limassol",
-      "server_name": "CH-CY#1",
+      "server_name": "CH-CY#2",
       "hostname": "node-cy-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -4737,7 +4847,7 @@
       "vpn": "wireguard",
       "country": "Cyprus",
       "city": "Limassol",
-      "server_name": "CH-CY#1",
+      "server_name": "CH-CY#2",
       "hostname": "node-cy-01.protonvpn.net",
       "wgpubkey": "e3RzM0pr0CkENa045wi0oBMzL3D6kfHbGW5rHWSOtig=",
       "secure_core": true,
@@ -4967,7 +5077,7 @@
       "vpn": "openvpn",
       "country": "Czech Republic",
       "city": "Prague",
-      "server_name": "IS-CZ#2",
+      "server_name": "IS-CZ#1",
       "hostname": "node-cz-05.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -4980,7 +5090,7 @@
       "vpn": "wireguard",
       "country": "Czech Republic",
       "city": "Prague",
-      "server_name": "IS-CZ#2",
+      "server_name": "IS-CZ#1",
       "hostname": "node-cz-05.protonvpn.net",
       "wgpubkey": "sDVKmYDevvGvpKNei9f2SDbx5FMFi6FqBmuRYG/EFg8=",
       "secure_core": true,
@@ -5289,7 +5399,7 @@
       "vpn": "openvpn",
       "country": "Denmark",
       "city": "Copenhagen",
-      "server_name": "IS-DK#1",
+      "server_name": "IS-DK#2",
       "hostname": "node-dk-07.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -5302,7 +5412,7 @@
       "vpn": "wireguard",
       "country": "Denmark",
       "city": "Copenhagen",
-      "server_name": "IS-DK#1",
+      "server_name": "IS-DK#2",
       "hostname": "node-dk-07.protonvpn.net",
       "wgpubkey": "9WowgFUh2itRfPh2SoaJsJHvxzXBZuD+xqdmBAf2CB4=",
       "secure_core": true,
@@ -5763,7 +5873,7 @@
       "vpn": "openvpn",
       "country": "Estonia",
       "city": "Tallinn",
-      "server_name": "SE-EE#1",
+      "server_name": "SE-EE#2",
       "hostname": "node-ee-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -5776,7 +5886,7 @@
       "vpn": "wireguard",
       "country": "Estonia",
       "city": "Tallinn",
-      "server_name": "SE-EE#1",
+      "server_name": "SE-EE#2",
       "hostname": "node-ee-01.protonvpn.net",
       "wgpubkey": "fHGPlsNkuvuyLoqKp/Yfh3R31jdGN5JWRZ5cE1aW/UM=",
       "secure_core": true,
@@ -5838,7 +5948,7 @@
       "vpn": "openvpn",
       "country": "Finland",
       "city": "Helsinki",
-      "server_name": "CH-FI#3",
+      "server_name": "CH-FI#2",
       "hostname": "node-fi-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -5851,7 +5961,7 @@
       "vpn": "wireguard",
       "country": "Finland",
       "city": "Helsinki",
-      "server_name": "CH-FI#3",
+      "server_name": "CH-FI#2",
       "hostname": "node-fi-03.protonvpn.net",
       "wgpubkey": "ievGDrxV0dKcjO7EM662c1Ziy0PVct0Ujse3CT4NQQw=",
       "secure_core": true,
@@ -5863,25 +5973,27 @@
       "vpn": "openvpn",
       "country": "Finland",
       "city": "Helsinki",
-      "server_name": "FI#1",
-      "hostname": "node-fi-01.protonvpn.net",
+      "server_name": "FI#100",
+      "hostname": "node-fi-08.protonvpn.net",
       "tcp": true,
       "udp": true,
       "stream": true,
+      "port_forward": true,
       "ips": [
-        "194.34.132.55"
+        "152.233.71.33"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Finland",
       "city": "Helsinki",
-      "server_name": "FI#1",
-      "hostname": "node-fi-01.protonvpn.net",
-      "wgpubkey": "z0xd29K3h6taRG+nGSvkgPXXzAOt+2V69dZTtjGoajs=",
+      "server_name": "FI#100",
+      "hostname": "node-fi-08.protonvpn.net",
+      "wgpubkey": "Zz6rURawI5wKfeEkFqDTI80OlGsneU4LkUqAJvQSohU=",
       "stream": true,
+      "port_forward": true,
       "ips": [
-        "194.34.132.55"
+        "152.233.71.33"
       ]
     },
     {
@@ -5909,6 +6021,33 @@
       "port_forward": true,
       "ips": [
         "185.90.60.210"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Finland",
+      "city": "Helsinki",
+      "server_name": "FI#138",
+      "hostname": "node-fi-07.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "152.233.71.34"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Finland",
+      "city": "Helsinki",
+      "server_name": "FI#138",
+      "hostname": "node-fi-07.protonvpn.net",
+      "wgpubkey": "58hO8pybW5l9XC5A24x/7XCI20idyHqWSycYroM1IQ8=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "152.233.71.34"
       ]
     },
     {
@@ -6000,25 +6139,79 @@
       "vpn": "openvpn",
       "country": "Finland",
       "city": "Helsinki",
-      "server_name": "SE-FI#2",
-      "hostname": "node-fi-01.protonvpn.net",
+      "server_name": "SE-FI#4",
+      "hostname": "node-fi-04.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.156.27"
+        "185.159.156.148"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Finland",
       "city": "Helsinki",
-      "server_name": "SE-FI#2",
-      "hostname": "node-fi-01.protonvpn.net",
-      "wgpubkey": "z0xd29K3h6taRG+nGSvkgPXXzAOt+2V69dZTtjGoajs=",
+      "server_name": "SE-FI#4",
+      "hostname": "node-fi-04.protonvpn.net",
+      "wgpubkey": "N3IkjWjh9PFh3Wo0srltI6X8pm9EJbc3hTu0sFfxSwE=",
       "secure_core": true,
       "ips": [
-        "185.159.156.27"
+        "185.159.156.148"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "France",
+      "city": "Bordeaux",
+      "server_name": "FR#720",
+      "hostname": "node-fr-46.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "195.86.24.178"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "France",
+      "city": "Bordeaux",
+      "server_name": "FR#720",
+      "hostname": "node-fr-46.protonvpn.net",
+      "wgpubkey": "V452vbr7AMQIbDA/fnYN8L+ah8GLghpIs8U1bJaINh8=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "195.86.24.178"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "France",
+      "city": "Bordeaux",
+      "server_name": "FR#760",
+      "hostname": "node-fr-47.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "195.86.24.177"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "France",
+      "city": "Bordeaux",
+      "server_name": "FR#760",
+      "hostname": "node-fr-47.protonvpn.net",
+      "wgpubkey": "aQglQ6eJc3odBAy0QLhYKNgX/KNh1/dNS1cKvK5KMzA=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "195.86.24.177"
       ]
     },
     {
@@ -6253,25 +6446,25 @@
       "vpn": "openvpn",
       "country": "France",
       "city": "Paris",
-      "server_name": "CH-FR#1",
-      "hostname": "node-fr-15.protonvpn.net",
+      "server_name": "CH-FR#8",
+      "hostname": "node-fr-21.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "62.169.136.219"
+        "62.169.136.225"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "France",
       "city": "Paris",
-      "server_name": "CH-FR#1",
-      "hostname": "node-fr-15.protonvpn.net",
-      "wgpubkey": "pSxXjpwlHAXXGJ2s3aRpAFLTNJXz60HKYWqKJqClo3Q=",
+      "server_name": "CH-FR#8",
+      "hostname": "node-fr-21.protonvpn.net",
+      "wgpubkey": "zeGY3uQTDqTiaxp6vGqFzXck1TPNnzY+JZ2iNI2BrRU=",
       "secure_core": true,
       "ips": [
-        "62.169.136.219"
+        "62.169.136.225"
       ]
     },
     {
@@ -6997,32 +7190,82 @@
       "vpn": "openvpn",
       "country": "France",
       "city": "Paris",
-      "server_name": "IS-FR#2",
-      "hostname": "node-fr-25.protonvpn.net",
+      "server_name": "IS-FR#5",
+      "hostname": "node-fr-30.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.158.245"
+        "185.159.158.76"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "France",
       "city": "Paris",
-      "server_name": "IS-FR#2",
-      "hostname": "node-fr-25.protonvpn.net",
-      "wgpubkey": "fEUJZ0KAOb0U8O4+wNYYlVBgtN6AOS2bbXyM07Dnvxk=",
+      "server_name": "IS-FR#5",
+      "hostname": "node-fr-30.protonvpn.net",
+      "wgpubkey": "73brgycS3YnRLfa2pZCHiXjIDJv6L091uSEDzFW88UI=",
       "secure_core": true,
       "ips": [
-        "185.159.158.245"
+        "185.159.158.76"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "France",
       "city": "Paris",
-      "server_name": "SE-FR#4",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-07.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.68"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-07.protonvpn.net",
+      "wgpubkey": "KG3FkqwD08/FBctMtWMWjaEMkUZS3qdcjztiUSWBCVc=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.68"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-13.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.93"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-13.protonvpn.net",
+      "wgpubkey": "V9f3hsjREcRebCDIoKJ6rTPqR/g89maWZSua6H73B1w=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.93"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
       "hostname": "node-fr-14.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -7035,12 +7278,62 @@
       "vpn": "wireguard",
       "country": "France",
       "city": "Paris",
-      "server_name": "SE-FR#4",
+      "server_name": "SE-FR#1",
       "hostname": "node-fr-14.protonvpn.net",
       "wgpubkey": "QkRTXcTgRJGTjSFe/Qaa8l6hi7NbITvGFRSdhUpMvSw=",
       "secure_core": true,
       "ips": [
         "185.159.156.94"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-29.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.160"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-29.protonvpn.net",
+      "wgpubkey": "VEtFeCo88R26OwlJ+F1hwNOPhewYNJHL+S078L477Gk=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.160"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-31.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.161"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "France",
+      "city": "Paris",
+      "server_name": "SE-FR#1",
+      "hostname": "node-fr-31.protonvpn.net",
+      "wgpubkey": "Syib8+Iw6m03YnFKZ6PcGuSEo8TT01DookzZ7DMkmQQ=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.161"
       ]
     },
     {
@@ -7159,7 +7452,7 @@
       "vpn": "openvpn",
       "country": "Georgia",
       "city": "Tbilisi",
-      "server_name": "IS-GE#2",
+      "server_name": "IS-GE#1",
       "hostname": "node-ge-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -7172,7 +7465,7 @@
       "vpn": "wireguard",
       "country": "Georgia",
       "city": "Tbilisi",
-      "server_name": "IS-GE#2",
+      "server_name": "IS-GE#1",
       "hostname": "node-ge-03.protonvpn.net",
       "wgpubkey": "7A19/lMrfmpFZARivC7FS8DcGxMn5uUq9LcOqFjzlDo=",
       "secure_core": true,
@@ -7378,26 +7671,76 @@
     {
       "vpn": "openvpn",
       "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "CH-DE#6",
-      "hostname": "node-de-20.protonvpn.net",
+      "city": "Berlin",
+      "server_name": "IS-DE#6",
+      "hostname": "node-de-26.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "79.135.104.30"
+        "185.159.158.241"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Germany",
+      "city": "Berlin",
+      "server_name": "IS-DE#6",
+      "hostname": "node-de-26.protonvpn.net",
+      "wgpubkey": "C+u+eQw5yWI2APCfVJwW6Ovj3g4IrTOfe+tMZnNz43s=",
+      "secure_core": true,
+      "ips": [
+        "185.159.158.241"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Germany",
+      "city": "Berlin",
+      "server_name": "SE-DE#3",
+      "hostname": "node-de-24.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.29"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Germany",
+      "city": "Berlin",
+      "server_name": "SE-DE#3",
+      "hostname": "node-de-24.protonvpn.net",
+      "wgpubkey": "MOLPnnM2MSq7s7KqAgpm+AWpmzFAtuE46qBFHeLg5Tk=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.29"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "server_name": "CH-DE#9",
+      "hostname": "node-de-23.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "79.135.104.37"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Germany",
       "city": "Frankfurt",
-      "server_name": "CH-DE#6",
-      "hostname": "node-de-20.protonvpn.net",
-      "wgpubkey": "lhESmyI5iT1MdL/H4toiuDR2oovh/bDxvGvH1O2VYmQ=",
+      "server_name": "CH-DE#9",
+      "hostname": "node-de-23.protonvpn.net",
+      "wgpubkey": "8ex7XSdk16ZIP+NeMqrU79rSHCY7oVQHqLGrM7vYsRs=",
       "secure_core": true,
       "ips": [
-        "79.135.104.30"
+        "79.135.104.37"
       ]
     },
     {
@@ -8012,131 +8355,6 @@
     },
     {
       "vpn": "openvpn",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "IS-DE#7",
-      "hostname": "node-de-30.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.158.250"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "IS-DE#7",
-      "hostname": "node-de-30.protonvpn.net",
-      "wgpubkey": "XVhgEmVfTwllba68JLfzHVCw2Jr5RQsRwHB3JrcbRHE=",
-      "secure_core": true,
-      "ips": [
-        "185.159.158.250"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-15.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.156.98"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-15.protonvpn.net",
-      "wgpubkey": "9xUSjs4KYUv0ySbhrYjwN/49TpHfmIcI/2KdGkOEGz0=",
-      "secure_core": true,
-      "ips": [
-        "185.159.156.98"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-24.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.156.29"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-24.protonvpn.net",
-      "wgpubkey": "MOLPnnM2MSq7s7KqAgpm+AWpmzFAtuE46qBFHeLg5Tk=",
-      "secure_core": true,
-      "ips": [
-        "185.159.156.29"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-28.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.156.134"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-28.protonvpn.net",
-      "wgpubkey": "dZaHVURZJIpIPz1DceHUu1QA0WCz9VYEKKey0cymHXI=",
-      "secure_core": true,
-      "ips": [
-        "185.159.156.134"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-29.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.156.135"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Germany",
-      "city": "Frankfurt",
-      "server_name": "SE-DE#1",
-      "hostname": "node-de-29.protonvpn.net",
-      "wgpubkey": "RxTOGGgZ2B+YEmqV+uJDWb2vlcFTi9FYK5gwKBHEbSo=",
-      "secure_core": true,
-      "ips": [
-        "185.159.156.135"
-      ]
-    },
-    {
-      "vpn": "openvpn",
       "country": "Ghana",
       "city": "Accra",
       "server_name": "GH#1",
@@ -8571,7 +8789,7 @@
       "vpn": "openvpn",
       "country": "Hong Kong",
       "city": "Hong Kong",
-      "server_name": "CH-HK#1",
+      "server_name": "CH-HK#2",
       "hostname": "node-hk-06.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -8584,12 +8802,37 @@
       "vpn": "wireguard",
       "country": "Hong Kong",
       "city": "Hong Kong",
-      "server_name": "CH-HK#1",
+      "server_name": "CH-HK#2",
       "hostname": "node-hk-06.protonvpn.net",
       "wgpubkey": "/AEriTfHYyrhW+bj1cDy9RroL4j4o1tv9sw4m+aB8lA=",
       "secure_core": true,
       "ips": [
         "62.169.136.232"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "server_name": "HK#27-TOR",
+      "hostname": "hk-27-tor.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "tor": true,
+      "ips": [
+        "156.146.45.139"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "server_name": "HK#27-TOR",
+      "hostname": "hk-27-tor.protonvpn.net",
+      "wgpubkey": "69aqlYVoz2XbbnHQi5iglZ3ISvD6HHTWeRAHMrqDPA0=",
+      "tor": true,
+      "ips": [
+        "156.146.45.139"
       ]
     },
     {
@@ -8683,7 +8926,32 @@
       "vpn": "openvpn",
       "country": "Hong Kong",
       "city": "Hong Kong",
-      "server_name": "IS-HK#3",
+      "server_name": "IS-HK#1",
+      "hostname": "node-hk-04.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.158.195"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "server_name": "IS-HK#1",
+      "hostname": "node-hk-04.protonvpn.net",
+      "wgpubkey": "b04WYLiUOie4OkYbneVXdqnmoGKZyU7Vpfb9N+Qf31c=",
+      "secure_core": true,
+      "ips": [
+        "185.159.158.195"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "server_name": "IS-HK#1",
       "hostname": "node-hk-05.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -8696,7 +8964,7 @@
       "vpn": "wireguard",
       "country": "Hong Kong",
       "city": "Hong Kong",
-      "server_name": "IS-HK#3",
+      "server_name": "IS-HK#1",
       "hostname": "node-hk-05.protonvpn.net",
       "wgpubkey": "giBCbR12im6jWSvwEQ0mJ1PH8NUhRFUDedozBSYC8n4=",
       "secure_core": true,
@@ -8708,7 +8976,32 @@
       "vpn": "openvpn",
       "country": "Hungary",
       "city": "Budapest",
-      "server_name": "CH-HU#3",
+      "server_name": "CH-HU#2",
+      "hostname": "node-hu-03.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.242"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Hungary",
+      "city": "Budapest",
+      "server_name": "CH-HU#2",
+      "hostname": "node-hu-03.protonvpn.net",
+      "wgpubkey": "AyifXfoAYFImnhwHKZpIvl4Mf0O1ecysYyInnaY13kQ=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.242"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Hungary",
+      "city": "Budapest",
+      "server_name": "CH-HU#2",
       "hostname": "node-hu-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -8721,7 +9014,7 @@
       "vpn": "wireguard",
       "country": "Hungary",
       "city": "Budapest",
-      "server_name": "CH-HU#3",
+      "server_name": "CH-HU#2",
       "hostname": "node-hu-04.protonvpn.net",
       "wgpubkey": "JhYnH6WPDoqd5kldH4Zd1pQLj9mBDxRwNt4uuMI0eRo=",
       "secure_core": true,
@@ -9003,7 +9296,7 @@
       "vpn": "openvpn",
       "country": "India",
       "city": "Mumbai",
-      "server_name": "SE-IN#1",
+      "server_name": "SE-IN#2",
       "hostname": "node-in-05.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -9016,7 +9309,7 @@
       "vpn": "wireguard",
       "country": "India",
       "city": "Mumbai",
-      "server_name": "SE-IN#1",
+      "server_name": "SE-IN#2",
       "hostname": "node-in-05.protonvpn.net",
       "wgpubkey": "QnqJI0C2xQZrKfZLrBaCHa2h3TZ9CBt6sCuzg3ue4X4=",
       "secure_core": true,
@@ -9028,7 +9321,7 @@
       "vpn": "openvpn",
       "country": "Indonesia",
       "city": "Jakarta",
-      "server_name": "CH-ID#2",
+      "server_name": "CH-ID#1",
       "hostname": "node-id-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -9041,7 +9334,7 @@
       "vpn": "wireguard",
       "country": "Indonesia",
       "city": "Jakarta",
-      "server_name": "CH-ID#2",
+      "server_name": "CH-ID#1",
       "hostname": "node-id-03.protonvpn.net",
       "wgpubkey": "xlyjovIxX3vLWzcB9jUrYRpniIi8cpsrwES97HS3JRM=",
       "secure_core": true,
@@ -9428,6 +9721,31 @@
     {
       "vpn": "openvpn",
       "country": "Israel",
+      "city": "Petah Tikva",
+      "server_name": "IS-IL#2",
+      "hostname": "node-il-03.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.158.194"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Israel",
+      "city": "Petah Tikva",
+      "server_name": "IS-IL#2",
+      "hostname": "node-il-03.protonvpn.net",
+      "wgpubkey": "fuzsEMv8BUmBY+Izb8+tN9Z1xaAD7/Cazj96hL8BHC8=",
+      "secure_core": true,
+      "ips": [
+        "185.159.158.194"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Israel",
       "city": "Tel Aviv",
       "server_name": "IL#14",
       "hostname": "node-il-04.protonvpn.net",
@@ -9483,7 +9801,7 @@
       "vpn": "openvpn",
       "country": "Israel",
       "city": "Tel Aviv",
-      "server_name": "SE-IL#1",
+      "server_name": "SE-IL#2",
       "hostname": "node-il-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -9496,7 +9814,7 @@
       "vpn": "wireguard",
       "country": "Israel",
       "city": "Tel Aviv",
-      "server_name": "SE-IL#1",
+      "server_name": "SE-IL#2",
       "hostname": "node-il-04.protonvpn.net",
       "wgpubkey": "6IPYGbtvg79F4rmEffmQtDXQD/vBnz+qoq0xpGNpIBk=",
       "secure_core": true,
@@ -9508,25 +9826,25 @@
       "vpn": "openvpn",
       "country": "Italy",
       "city": "Milan",
-      "server_name": "CH-IT#3",
-      "hostname": "node-it-05.protonvpn.net",
+      "server_name": "CH-IT#4",
+      "hostname": "node-it-06.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "62.169.136.235"
+        "62.169.136.234"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Italy",
       "city": "Milan",
-      "server_name": "CH-IT#3",
-      "hostname": "node-it-05.protonvpn.net",
-      "wgpubkey": "Eq21XF3A63IbiEDBdIj5T2uKXtHZDj7mfiJIXVcOQXk=",
+      "server_name": "CH-IT#4",
+      "hostname": "node-it-06.protonvpn.net",
+      "wgpubkey": "WeqHIUm2kUqZVMcr+6r5qxgM1FT9N/s/BAbEBPF/O0Q=",
       "secure_core": true,
       "ips": [
-        "62.169.136.235"
+        "62.169.136.234"
       ]
     },
     {
@@ -9755,7 +10073,7 @@
       "vpn": "openvpn",
       "country": "Japan",
       "city": "Tokyo",
-      "server_name": "CH-JP#2",
+      "server_name": "CH-JP#1",
       "hostname": "node-jp-12.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -9768,62 +10086,12 @@
       "vpn": "wireguard",
       "country": "Japan",
       "city": "Tokyo",
-      "server_name": "CH-JP#2",
+      "server_name": "CH-JP#1",
       "hostname": "node-jp-12.protonvpn.net",
       "wgpubkey": "7FslkahrdLwGbv4QSX5Cft5CtQLmBUlpWC382SSF7Hw=",
       "secure_core": true,
       "ips": [
         "62.169.136.80"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Japan",
-      "city": "Tokyo",
-      "server_name": "CH-JP#2",
-      "hostname": "node-jp-29.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.208"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Japan",
-      "city": "Tokyo",
-      "server_name": "CH-JP#2",
-      "hostname": "node-jp-29.protonvpn.net",
-      "wgpubkey": "d38wbEHG3sJG+0s34lCGtYU2AwZ9E/WrP3qM9gL7Xi8=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.208"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Japan",
-      "city": "Tokyo",
-      "server_name": "CH-JP#2",
-      "hostname": "node-jp-30.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.40"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Japan",
-      "city": "Tokyo",
-      "server_name": "CH-JP#2",
-      "hostname": "node-jp-30.protonvpn.net",
-      "wgpubkey": "dMSVWPppIq7F2mVK99Le8G83r+b18Jx07spFvwmrPwg=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.40"
       ]
     },
     {
@@ -10405,7 +10673,7 @@
       "vpn": "openvpn",
       "country": "Japan",
       "city": "Tokyo",
-      "server_name": "SE-JP#1",
+      "server_name": "SE-JP#2",
       "hostname": "node-jp-12.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -10418,37 +10686,12 @@
       "vpn": "wireguard",
       "country": "Japan",
       "city": "Tokyo",
-      "server_name": "SE-JP#1",
+      "server_name": "SE-JP#2",
       "hostname": "node-jp-12.protonvpn.net",
       "wgpubkey": "7FslkahrdLwGbv4QSX5Cft5CtQLmBUlpWC382SSF7Hw=",
       "secure_core": true,
       "ips": [
         "185.159.156.37"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Japan",
-      "city": "Tokyo",
-      "server_name": "SE-JP#1",
-      "hostname": "node-jp-14.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "185.159.156.56"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Japan",
-      "city": "Tokyo",
-      "server_name": "SE-JP#1",
-      "hostname": "node-jp-14.protonvpn.net",
-      "wgpubkey": "lDqI02+FFU6CeisxCSKxVgi28TKT9SowZybo1M4abEU=",
-      "secure_core": true,
-      "ips": [
-        "185.159.156.56"
       ]
     },
     {
@@ -10719,7 +10962,7 @@
       "vpn": "openvpn",
       "country": "Korea",
       "city": "Seoul",
-      "server_name": "SE-KR#2",
+      "server_name": "SE-KR#1",
       "hostname": "node-kr-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -10732,7 +10975,7 @@
       "vpn": "wireguard",
       "country": "Korea",
       "city": "Seoul",
-      "server_name": "SE-KR#2",
+      "server_name": "SE-KR#1",
       "hostname": "node-kr-03.protonvpn.net",
       "wgpubkey": "kwmJ9x2fBnD1PyYM9alhOW835krOfgVCr6ArMLA1pGk=",
       "secure_core": true,
@@ -10929,7 +11172,20 @@
       "vpn": "openvpn",
       "country": "Latvia",
       "city": "Riga",
-      "server_name": "CH-LV#3",
+      "server_name": "CH-LV#2",
+      "hostname": "node-lv-01.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.61"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Latvia",
+      "city": "Riga",
+      "server_name": "CH-LV#2",
       "hostname": "node-lv-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -10942,12 +11198,49 @@
       "vpn": "wireguard",
       "country": "Latvia",
       "city": "Riga",
-      "server_name": "CH-LV#3",
+      "server_name": "CH-LV#2",
+      "hostname": "node-lv-01.protonvpn.net",
+      "wgpubkey": "Kpf5yweL4i6lC7Tx4AeVExvJ7zwwP/SyNiP5sdHyBDA=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.61"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Latvia",
+      "city": "Riga",
+      "server_name": "CH-LV#2",
       "hostname": "node-lv-01.protonvpn.net",
       "wgpubkey": "Kpf5yweL4i6lC7Tx4AeVExvJ7zwwP/SyNiP5sdHyBDA=",
       "secure_core": true,
       "ips": [
         "62.169.136.81"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Latvia",
+      "city": "Riga",
+      "server_name": "CH-LV#2",
+      "hostname": "node-lv-02.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "79.135.104.27"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Latvia",
+      "city": "Riga",
+      "server_name": "CH-LV#2",
+      "hostname": "node-lv-02.protonvpn.net",
+      "wgpubkey": "X+TnM1PwewbKon/eJBH5Lt5eG5R76N+NQq+/ZFMppXM=",
+      "secure_core": true,
+      "ips": [
+        "79.135.104.27"
       ]
     },
     {
@@ -11156,7 +11449,57 @@
       "vpn": "openvpn",
       "country": "Lithuania",
       "city": "Vilnius",
-      "server_name": "CH-LT#4",
+      "server_name": "CH-LT#2",
+      "hostname": "node-lt-01b.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "79.135.104.20"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Lithuania",
+      "city": "Vilnius",
+      "server_name": "CH-LT#2",
+      "hostname": "node-lt-01b.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.110"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Lithuania",
+      "city": "Vilnius",
+      "server_name": "CH-LT#2",
+      "hostname": "node-lt-01b.protonvpn.net",
+      "wgpubkey": "bRGHR+5TEOvd2KR2dJJm9nOH1bboFu2omY4pW2EVZH8=",
+      "secure_core": true,
+      "ips": [
+        "79.135.104.20"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Lithuania",
+      "city": "Vilnius",
+      "server_name": "CH-LT#2",
+      "hostname": "node-lt-01b.protonvpn.net",
+      "wgpubkey": "bRGHR+5TEOvd2KR2dJJm9nOH1bboFu2omY4pW2EVZH8=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.110"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Lithuania",
+      "city": "Vilnius",
+      "server_name": "CH-LT#2",
       "hostname": "node-lt-02.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -11169,7 +11512,7 @@
       "vpn": "wireguard",
       "country": "Lithuania",
       "city": "Vilnius",
-      "server_name": "CH-LT#4",
+      "server_name": "CH-LT#2",
       "hostname": "node-lt-02.protonvpn.net",
       "wgpubkey": "BqyPHId2xAJj+iblt82NpDvvFu4BjhHqi2bYBKB20QE=",
       "secure_core": true,
@@ -11210,20 +11553,7 @@
       "vpn": "openvpn",
       "country": "Luxembourg",
       "city": "Luxembourg",
-      "server_name": "CH-LU#2",
-      "hostname": "node-lu-04.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.9"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Luxembourg",
-      "city": "Luxembourg",
-      "server_name": "CH-LU#2",
+      "server_name": "CH-LU#1",
       "hostname": "node-lu-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -11236,19 +11566,7 @@
       "vpn": "wireguard",
       "country": "Luxembourg",
       "city": "Luxembourg",
-      "server_name": "CH-LU#2",
-      "hostname": "node-lu-04.protonvpn.net",
-      "wgpubkey": "buYqE3X8Wf8X/v5NtHVXYgLk45+2og8MVEbgQAkEyBw=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.9"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Luxembourg",
-      "city": "Luxembourg",
-      "server_name": "CH-LU#2",
+      "server_name": "CH-LU#1",
       "hostname": "node-lu-04.protonvpn.net",
       "wgpubkey": "buYqE3X8Wf8X/v5NtHVXYgLk45+2og8MVEbgQAkEyBw=",
       "secure_core": true,
@@ -11449,7 +11767,32 @@
       "vpn": "openvpn",
       "country": "Malaysia",
       "city": "Johor Bahru",
-      "server_name": "CH-MY#1",
+      "server_name": "MY#33",
+      "hostname": "node-my-01.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "ips": [
+        "37.0.12.226"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Malaysia",
+      "city": "Johor Bahru",
+      "server_name": "MY#33",
+      "hostname": "node-my-01.protonvpn.net",
+      "wgpubkey": "q1kKuYwINzdtZixXob7kFce9AtP0O5fbeR2z7XALbiw=",
+      "stream": true,
+      "ips": [
+        "37.0.12.226"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Malaysia",
+      "city": "Kuala Lumpur",
+      "server_name": "CH-MY#2",
       "hostname": "node-my-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -11461,8 +11804,8 @@
     {
       "vpn": "wireguard",
       "country": "Malaysia",
-      "city": "Johor Bahru",
-      "server_name": "CH-MY#1",
+      "city": "Kuala Lumpur",
+      "server_name": "CH-MY#2",
       "hostname": "node-my-01.protonvpn.net",
       "wgpubkey": "q1kKuYwINzdtZixXob7kFce9AtP0O5fbeR2z7XALbiw=",
       "secure_core": true,
@@ -11473,26 +11816,26 @@
     {
       "vpn": "openvpn",
       "country": "Malaysia",
-      "city": "Johor Bahru",
-      "server_name": "MY#33",
-      "hostname": "node-my-01.protonvpn.net",
+      "city": "Kuala Lumpur",
+      "server_name": "CH-MY#2",
+      "hostname": "node-my-03.protonvpn.net",
       "tcp": true,
       "udp": true,
-      "stream": true,
+      "secure_core": true,
       "ips": [
-        "37.0.12.226"
+        "62.169.136.116"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Malaysia",
-      "city": "Johor Bahru",
-      "server_name": "MY#33",
-      "hostname": "node-my-01.protonvpn.net",
-      "wgpubkey": "q1kKuYwINzdtZixXob7kFce9AtP0O5fbeR2z7XALbiw=",
-      "stream": true,
+      "city": "Kuala Lumpur",
+      "server_name": "CH-MY#2",
+      "hostname": "node-my-03.protonvpn.net",
+      "wgpubkey": "ZnYhC9YtVpkKZUk0pEoYrkWR01d9INzzJRcOcwBA7Ak=",
+      "secure_core": true,
       "ips": [
-        "37.0.12.226"
+        "62.169.136.116"
       ]
     },
     {
@@ -11784,25 +12127,25 @@
       "vpn": "openvpn",
       "country": "Mexico",
       "city": "Mexico City",
-      "server_name": "CH-MX#4",
-      "hostname": "node-mx-22.protonvpn.net",
+      "server_name": "CH-MX#2",
+      "hostname": "node-mx-03.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "62.169.136.115"
+        "62.169.136.218"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Mexico",
       "city": "Mexico City",
-      "server_name": "CH-MX#4",
-      "hostname": "node-mx-22.protonvpn.net",
-      "wgpubkey": "c4hRqWQ0Dh7xh5Ms1ZHcKcp8JmWuiLqB7zdPHpuKZDE=",
+      "server_name": "CH-MX#2",
+      "hostname": "node-mx-03.protonvpn.net",
+      "wgpubkey": "tHwmpVZsh4yfoA9/vWbacF6cWcXUKE9wuDP5bz66oh8=",
       "secure_core": true,
       "ips": [
-        "62.169.136.115"
+        "62.169.136.218"
       ]
     },
     {
@@ -12000,6 +12343,31 @@
       "vpn": "openvpn",
       "country": "Mexico",
       "city": "Mexico City",
+      "server_name": "MX-FREE#11",
+      "hostname": "node-mx-16.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "free": true,
+      "ips": [
+        "84.20.27.48"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Mexico",
+      "city": "Mexico City",
+      "server_name": "MX-FREE#11",
+      "hostname": "node-mx-16.protonvpn.net",
+      "wgpubkey": "7VxfDXa073wXtKpGeczTuID/XmwSwmWSPTUBt20SwBo=",
+      "free": true,
+      "ips": [
+        "84.20.27.48"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Mexico",
+      "city": "Mexico City",
       "server_name": "MX-FREE#17",
       "hostname": "node-mx-25.protonvpn.net",
       "tcp": true,
@@ -12075,7 +12443,7 @@
       "vpn": "openvpn",
       "country": "Mexico",
       "city": "Querétaro",
-      "server_name": "IS-MX#2",
+      "server_name": "IS-MX#1",
       "hostname": "node-mx-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -12088,7 +12456,7 @@
       "vpn": "wireguard",
       "country": "Mexico",
       "city": "Querétaro",
-      "server_name": "IS-MX#2",
+      "server_name": "IS-MX#1",
       "hostname": "node-mx-04.protonvpn.net",
       "wgpubkey": "1xu8nfLw2vwZzNJrxH0clvo37vfGHsUCk4QHeG2WijM=",
       "secure_core": true,
@@ -12551,7 +12919,7 @@
       "vpn": "openvpn",
       "country": "Netherlands",
       "city": "Amsterdam",
-      "server_name": "CH-NL#2",
+      "server_name": "CH-NL#1",
       "hostname": "node-nl-165.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -12564,212 +12932,12 @@
       "vpn": "wireguard",
       "country": "Netherlands",
       "city": "Amsterdam",
-      "server_name": "CH-NL#2",
+      "server_name": "CH-NL#1",
       "hostname": "node-nl-165.protonvpn.net",
       "wgpubkey": "+veOJwVuUpP9QAx4q3krdh4pTBgOyqew1TTTDnyITRg=",
       "secure_core": true,
       "ips": [
         "62.169.136.197"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-166.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.198"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-166.protonvpn.net",
-      "wgpubkey": "WTKsVAtA2WFjJQmOQTsdvasBOG1vxmbJrnu0f0cpVSk=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.198"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-167.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.199"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-167.protonvpn.net",
-      "wgpubkey": "MdCt0zxKeG5K8yECIBFYeXwrS40E2QC03cCH1BWCVVY=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.199"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-168.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.91"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-168.protonvpn.net",
-      "wgpubkey": "s2Eo2xDw/yvvLjltF8VJT84k+T1K1+veCEE9uKC6gjo=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.91"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-204.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.236"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-204.protonvpn.net",
-      "wgpubkey": "Zee6nAIrhwMYEHBolukyS/ir3FK76KRf0OE8FGtKUnI=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.236"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-209.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.96"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-209.protonvpn.net",
-      "wgpubkey": "YgGdHIXeCQgBc4nXKJ4vct8S0fPqBpTgk4I8gh3uMEg=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.96"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-211.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.103"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-211.protonvpn.net",
-      "wgpubkey": "3P4ocB2/quwPDO74RB/tUx8VSqeDWPfGs5NrhL/qnFc=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.103"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-212.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.98"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-212.protonvpn.net",
-      "wgpubkey": "OJv7H1H34Og2BqBwrUdTQPXZPD0oG1rh7wkMWAgGUAQ=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.98"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-215.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.99"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Netherlands",
-      "city": "Amsterdam",
-      "server_name": "CH-NL#2",
-      "hostname": "node-nl-215.protonvpn.net",
-      "wgpubkey": "9E5iMJSAG7GKxLXJ+AmiE66vfxx41V7aknXCHmvbqlk=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.99"
       ]
     },
     {
@@ -13757,6 +13925,56 @@
       "ips": [
         "169.150.196.155",
         "2a02:6ea0:c041:6647::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "server_name": "NL#959",
+      "hostname": "node-nl-121.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "free": true,
+      "ips": [
+        "23.109.47.97"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "server_name": "NL#959",
+      "hostname": "node-nl-121.protonvpn.net",
+      "wgpubkey": "VtMWJXLoQkQ4eov3Fd3cLZ4sPa8QKrKxYXGx3QVLbyw=",
+      "free": true,
+      "ips": [
+        "23.109.47.97"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "server_name": "NL#960",
+      "hostname": "node-nl-122.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "free": true,
+      "ips": [
+        "23.109.47.151"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Netherlands",
+      "city": "Amsterdam",
+      "server_name": "NL#960",
+      "hostname": "node-nl-122.protonvpn.net",
+      "wgpubkey": "T/uBMlQ61xAcQWgpUIk4fk7pBh9eEH45NYwaVGpYdgU=",
+      "free": true,
+      "ips": [
+        "23.109.47.151"
       ]
     },
     {
@@ -14822,32 +15040,82 @@
       "vpn": "openvpn",
       "country": "Netherlands",
       "city": "Amsterdam",
-      "server_name": "SE-NL#10",
-      "hostname": "node-nl-53.protonvpn.net",
+      "server_name": "SE-NL#2",
+      "hostname": "node-nl-216.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.156.91"
+        "185.159.156.133"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Netherlands",
       "city": "Amsterdam",
-      "server_name": "SE-NL#10",
-      "hostname": "node-nl-53.protonvpn.net",
-      "wgpubkey": "/i7jCNpcqVBUkY07gVlILN4nFdvZHmxvreAOgLGoZGg=",
+      "server_name": "SE-NL#2",
+      "hostname": "node-nl-216.protonvpn.net",
+      "wgpubkey": "D8Sqlj3TYwwnTkycV08HAlxcXXS3Ura4oamz8rB5ImM=",
       "secure_core": true,
       "ips": [
-        "185.159.156.91"
+        "185.159.156.133"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "New Zealand",
       "city": "Auckland",
-      "server_name": "CH-NZ#4",
+      "server_name": "CH-NZ#2",
+      "hostname": "node-nz-03.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.97"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "New Zealand",
+      "city": "Auckland",
+      "server_name": "CH-NZ#2",
+      "hostname": "node-nz-03.protonvpn.net",
+      "wgpubkey": "/QKfRMQaQKdQ4UAwmQc8KKShfc3Mjl1HcKiiGEoWwTU=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.97"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "New Zealand",
+      "city": "Auckland",
+      "server_name": "CH-NZ#2",
+      "hostname": "node-nz-04.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.213"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "New Zealand",
+      "city": "Auckland",
+      "server_name": "CH-NZ#2",
+      "hostname": "node-nz-04.protonvpn.net",
+      "wgpubkey": "8Rm0uoG0H9BcSuA67/5gBv8tJgFZXNLm4sqEtkB9Nmw=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.213"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "New Zealand",
+      "city": "Auckland",
+      "server_name": "CH-NZ#2",
       "hostname": "node-nz-05.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -14860,7 +15128,7 @@
       "vpn": "wireguard",
       "country": "New Zealand",
       "city": "Auckland",
-      "server_name": "CH-NZ#4",
+      "server_name": "CH-NZ#2",
       "hostname": "node-nz-05.protonvpn.net",
       "wgpubkey": "K0IdhKiVr1DZOWL/tc3ojKLzkdfkcdXbdqfXCRz3bHk=",
       "secure_core": true,
@@ -15057,7 +15325,7 @@
       "vpn": "openvpn",
       "country": "New Zealand",
       "city": "Auckland",
-      "server_name": "SE-NZ#1",
+      "server_name": "SE-NZ#2",
       "hostname": "node-nz-06.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -15070,7 +15338,7 @@
       "vpn": "wireguard",
       "country": "New Zealand",
       "city": "Auckland",
-      "server_name": "SE-NZ#1",
+      "server_name": "SE-NZ#2",
       "hostname": "node-nz-06.protonvpn.net",
       "wgpubkey": "o42XUMTr94SmEvM+1vGWvSwgn9eieVsnOIjO9l1PPWg=",
       "secure_core": true,
@@ -15425,7 +15693,7 @@
       "vpn": "openvpn",
       "country": "Norway",
       "city": "Oslo",
-      "server_name": "SE-NO#1",
+      "server_name": "SE-NO#2",
       "hostname": "node-no-07.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -15438,7 +15706,7 @@
       "vpn": "wireguard",
       "country": "Norway",
       "city": "Oslo",
-      "server_name": "SE-NO#1",
+      "server_name": "SE-NO#2",
       "hostname": "node-no-07.protonvpn.net",
       "wgpubkey": "/0vWJERpbXUXRThD8pnWYfZ3HrEaRTp5ZBcE2YQw7TI=",
       "secure_core": true,
@@ -15587,7 +15855,7 @@
       "vpn": "openvpn",
       "country": "Palestine, State of",
       "city": "Ramallah",
-      "server_name": "CH-PS#2",
+      "server_name": "CH-PS#1",
       "hostname": "node-ps-01b.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -15600,7 +15868,7 @@
       "vpn": "wireguard",
       "country": "Palestine, State of",
       "city": "Ramallah",
-      "server_name": "CH-PS#2",
+      "server_name": "CH-PS#1",
       "hostname": "node-ps-01b.protonvpn.net",
       "wgpubkey": "/m+lOFOCKVLGaRzX/sPZ+CiFO0Rtmg49dhC+nd2VOU8=",
       "secure_core": true,
@@ -15797,7 +16065,7 @@
       "vpn": "openvpn",
       "country": "Peru",
       "city": "Lima",
-      "server_name": "IS-PE#2",
+      "server_name": "IS-PE#1",
       "hostname": "node-pe-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -15810,7 +16078,7 @@
       "vpn": "wireguard",
       "country": "Peru",
       "city": "Lima",
-      "server_name": "IS-PE#2",
+      "server_name": "IS-PE#1",
       "hostname": "node-pe-04.protonvpn.net",
       "wgpubkey": "nU424h7OX5hXUFFY850oxpmxOoAMSBZ60pDOyj+z/WA=",
       "secure_core": true,
@@ -15936,7 +16204,36 @@
       "vpn": "openvpn",
       "country": "Philippines",
       "city": "Manila",
-      "server_name": "SE-PH#2",
+      "server_name": "PH#20",
+      "hostname": "node-ph-02.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "129.227.103.50",
+        "2602:ffe4:c06:408c::10"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Philippines",
+      "city": "Manila",
+      "server_name": "PH#20",
+      "hostname": "node-ph-02.protonvpn.net",
+      "wgpubkey": "QcuabmM58HRpJeA+neh1SPnls5cPErcCpJQaYia5+gg=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "129.227.103.50",
+        "2602:ffe4:c06:408c::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Philippines",
+      "city": "Manila",
+      "server_name": "SE-PH#1",
       "hostname": "node-ph-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -15949,7 +16246,7 @@
       "vpn": "wireguard",
       "country": "Philippines",
       "city": "Manila",
-      "server_name": "SE-PH#2",
+      "server_name": "SE-PH#1",
       "hostname": "node-ph-01.protonvpn.net",
       "wgpubkey": "YHiExIkSK5Jqk/P6zO3UIDmf4B5NgClT2hqOXYCxD0g=",
       "secure_core": true,
@@ -16322,34 +16619,7 @@
       "vpn": "openvpn",
       "country": "Poland",
       "city": "Warsaw",
-      "server_name": "PL-FREE#13",
-      "hostname": "node-pl-12.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "free": true,
-      "ips": [
-        "149.102.244.112",
-        "2a02:6ea0:ce14:3035::10"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Poland",
-      "city": "Warsaw",
-      "server_name": "PL-FREE#13",
-      "hostname": "node-pl-12.protonvpn.net",
-      "wgpubkey": "zear23pwkz4A+s8Q3KiCW8el4SrYYzv/lSgd4+xrVEU=",
-      "free": true,
-      "ips": [
-        "149.102.244.112",
-        "2a02:6ea0:ce14:3035::10"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Poland",
-      "city": "Warsaw",
-      "server_name": "SE-PL#1",
+      "server_name": "SE-PL#2",
       "hostname": "node-pl-15.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -16362,7 +16632,7 @@
       "vpn": "wireguard",
       "country": "Poland",
       "city": "Warsaw",
-      "server_name": "SE-PL#1",
+      "server_name": "SE-PL#2",
       "hostname": "node-pl-15.protonvpn.net",
       "wgpubkey": "wpfRQRhJirL++QclFH6SDhc+TuJJB4UxbCABy7A1tS4=",
       "secure_core": true,
@@ -16584,7 +16854,7 @@
       "vpn": "openvpn",
       "country": "Puerto Rico",
       "city": "San Juan",
-      "server_name": "IS-PR#2",
+      "server_name": "IS-PR#1",
       "hostname": "node-pr-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -16597,7 +16867,7 @@
       "vpn": "wireguard",
       "country": "Puerto Rico",
       "city": "San Juan",
-      "server_name": "IS-PR#2",
+      "server_name": "IS-PR#1",
       "hostname": "node-pr-01.protonvpn.net",
       "wgpubkey": "bwxgdI9Jo1QCuw9g9VvfenOBrPouBxFkdnQgRjHvrSU=",
       "secure_core": true,
@@ -16769,7 +17039,7 @@
       "vpn": "openvpn",
       "country": "Romania",
       "city": "Bucharest",
-      "server_name": "CH-RO#2",
+      "server_name": "CH-RO#1",
       "hostname": "node-ro-08.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -16779,40 +17049,15 @@
       ]
     },
     {
-      "vpn": "openvpn",
-      "country": "Romania",
-      "city": "Bucharest",
-      "server_name": "CH-RO#2",
-      "hostname": "node-ro-08.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.11"
-      ]
-    },
-    {
       "vpn": "wireguard",
       "country": "Romania",
       "city": "Bucharest",
-      "server_name": "CH-RO#2",
+      "server_name": "CH-RO#1",
       "hostname": "node-ro-08.protonvpn.net",
       "wgpubkey": "oXJDkB7ARwfgC1j8nJMTPz1s8zHDy72V3UxgERs9YjI=",
       "secure_core": true,
       "ips": [
         "79.135.104.49"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Romania",
-      "city": "Bucharest",
-      "server_name": "CH-RO#2",
-      "hostname": "node-ro-08.protonvpn.net",
-      "wgpubkey": "oXJDkB7ARwfgC1j8nJMTPz1s8zHDy72V3UxgERs9YjI=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.11"
       ]
     },
     {
@@ -17232,7 +17477,32 @@
       "vpn": "openvpn",
       "country": "Romania",
       "city": "Bucharest",
-      "server_name": "SE-RO#3",
+      "server_name": "SE-RO#1",
+      "hostname": "node-ro-02.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.81"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Romania",
+      "city": "Bucharest",
+      "server_name": "SE-RO#1",
+      "hostname": "node-ro-02.protonvpn.net",
+      "wgpubkey": "5Zfe5nMk+zqZKkvorCiUwTqVidCwTG2UREvUTyswDmo=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.81"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Romania",
+      "city": "Bucharest",
+      "server_name": "SE-RO#1",
       "hostname": "node-ro-20.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -17245,7 +17515,7 @@
       "vpn": "wireguard",
       "country": "Romania",
       "city": "Bucharest",
-      "server_name": "SE-RO#3",
+      "server_name": "SE-RO#1",
       "hostname": "node-ro-20.protonvpn.net",
       "wgpubkey": "FdY0VoOXLg/D8DVsvv4CcvsvHyXvv9W09uy1Sy9A0XE=",
       "secure_core": true,
@@ -17257,57 +17527,7 @@
       "vpn": "openvpn",
       "country": "Russian Federation",
       "city": "Moscow",
-      "server_name": "CH-RU#1",
-      "hostname": "node-ru-04.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.25"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Russian Federation",
-      "city": "Moscow",
-      "server_name": "CH-RU#1",
-      "hostname": "node-ru-04.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.12"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Russian Federation",
-      "city": "Moscow",
-      "server_name": "CH-RU#1",
-      "hostname": "node-ru-04.protonvpn.net",
-      "wgpubkey": "7sF0UKgxoQr188w2kYOI2vunvk5XiMbDoKe4sdCDP3s=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.25"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Russian Federation",
-      "city": "Moscow",
-      "server_name": "CH-RU#1",
-      "hostname": "node-ru-04.protonvpn.net",
-      "wgpubkey": "7sF0UKgxoQr188w2kYOI2vunvk5XiMbDoKe4sdCDP3s=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.12"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Russian Federation",
-      "city": "Moscow",
-      "server_name": "CH-RU#1",
+      "server_name": "CH-RU#4",
       "hostname": "node-ru-06.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -17320,7 +17540,7 @@
       "vpn": "wireguard",
       "country": "Russian Federation",
       "city": "Moscow",
-      "server_name": "CH-RU#1",
+      "server_name": "CH-RU#4",
       "hostname": "node-ru-06.protonvpn.net",
       "wgpubkey": "OYsPkwZXR/gHUnffnNjBhtnlWdMiOh3m/ncFDPP2Ln0=",
       "secure_core": true,
@@ -17332,7 +17552,7 @@
       "vpn": "openvpn",
       "country": "Russian Federation",
       "city": "Moscow",
-      "server_name": "IS-RU#2",
+      "server_name": "IS-RU#1",
       "hostname": "node-ru-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -17345,7 +17565,7 @@
       "vpn": "wireguard",
       "country": "Russian Federation",
       "city": "Moscow",
-      "server_name": "IS-RU#2",
+      "server_name": "IS-RU#1",
       "hostname": "node-ru-04.protonvpn.net",
       "wgpubkey": "7sF0UKgxoQr188w2kYOI2vunvk5XiMbDoKe4sdCDP3s=",
       "secure_core": true,
@@ -17673,7 +17893,7 @@
       "vpn": "openvpn",
       "country": "Serbia",
       "city": "Belgrade",
-      "server_name": "CH-RS#2",
+      "server_name": "CH-RS#1",
       "hostname": "node-rs-01b.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -17686,37 +17906,12 @@
       "vpn": "wireguard",
       "country": "Serbia",
       "city": "Belgrade",
-      "server_name": "CH-RS#2",
+      "server_name": "CH-RS#1",
       "hostname": "node-rs-01b.protonvpn.net",
       "wgpubkey": "5H/Al8MzQNlRehSUbEIRH/rZbfRNdMk04/XgK3hhkwE=",
       "secure_core": true,
       "ips": [
         "62.169.136.27"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Serbia",
-      "city": "Belgrade",
-      "server_name": "CH-RS#2",
-      "hostname": "node-rs-02.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.34"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Serbia",
-      "city": "Belgrade",
-      "server_name": "CH-RS#2",
-      "hostname": "node-rs-02.protonvpn.net",
-      "wgpubkey": "Urm+zMLHBP105h7X9Qm/Ir+38vMnz8kiEoee9H/FLQE=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.34"
       ]
     },
     {
@@ -17804,7 +17999,7 @@
       "vpn": "openvpn",
       "country": "Serbia",
       "city": "Belgrade",
-      "server_name": "SE-RS#1",
+      "server_name": "SE-RS#2",
       "hostname": "node-rs-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -17817,7 +18012,7 @@
       "vpn": "wireguard",
       "country": "Serbia",
       "city": "Belgrade",
-      "server_name": "SE-RS#1",
+      "server_name": "SE-RS#2",
       "hostname": "node-rs-03.protonvpn.net",
       "wgpubkey": "ts8WajtirB+oQIkcma/cIZ+IO+yO02Q4Ld+j5TmbBU8=",
       "secure_core": true,
@@ -17854,7 +18049,7 @@
       "vpn": "openvpn",
       "country": "Singapore",
       "city": "Singapore",
-      "server_name": "SE-SG#1",
+      "server_name": "SE-SG#2",
       "hostname": "node-sg-15.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -17867,7 +18062,7 @@
       "vpn": "wireguard",
       "country": "Singapore",
       "city": "Singapore",
-      "server_name": "SE-SG#1",
+      "server_name": "SE-SG#2",
       "hostname": "node-sg-15.protonvpn.net",
       "wgpubkey": "06SGCCwQ/ftEmlj5x8wX0Df5Rbi66tkFcvrwe/AuuDc=",
       "secure_core": true,
@@ -18388,7 +18583,7 @@
       "vpn": "openvpn",
       "country": "Slovakia",
       "city": "Bratislava",
-      "server_name": "CH-SK#3",
+      "server_name": "CH-SK#2",
       "hostname": "node-sk-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -18398,15 +18593,90 @@
       ]
     },
     {
+      "vpn": "openvpn",
+      "country": "Slovakia",
+      "city": "Bratislava",
+      "server_name": "CH-SK#2",
+      "hostname": "node-sk-01.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.85"
+      ]
+    },
+    {
       "vpn": "wireguard",
       "country": "Slovakia",
       "city": "Bratislava",
-      "server_name": "CH-SK#3",
+      "server_name": "CH-SK#2",
       "hostname": "node-sk-01.protonvpn.net",
       "wgpubkey": "kxtiQsbblJPBJcrw8p2SdtJ8auswUd5PxHIGXNxkvFw=",
       "secure_core": true,
       "ips": [
         "62.169.136.62"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Slovakia",
+      "city": "Bratislava",
+      "server_name": "CH-SK#2",
+      "hostname": "node-sk-01.protonvpn.net",
+      "wgpubkey": "kxtiQsbblJPBJcrw8p2SdtJ8auswUd5PxHIGXNxkvFw=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.85"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Slovakia",
+      "city": "Bratislava",
+      "server_name": "CH-SK#2",
+      "hostname": "node-sk-02.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "79.135.104.57"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Slovakia",
+      "city": "Bratislava",
+      "server_name": "CH-SK#2",
+      "hostname": "node-sk-02.protonvpn.net",
+      "wgpubkey": "kVySpobi4m6sAQgjYTxgYxhcddzXOz5YZLHyIm0oa3g=",
+      "secure_core": true,
+      "ips": [
+        "79.135.104.57"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Slovakia",
+      "city": "Bratislava",
+      "server_name": "CH-SK#2",
+      "hostname": "node-sk-03.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "79.135.104.107"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Slovakia",
+      "city": "Bratislava",
+      "server_name": "CH-SK#2",
+      "hostname": "node-sk-03.protonvpn.net",
+      "wgpubkey": "6JuZ/DlzL0P+zXowYtTyKZUux3qZg9GhL0ubKs86808=",
+      "secure_core": true,
+      "ips": [
+        "79.135.104.107"
       ]
     },
     {
@@ -18650,31 +18920,6 @@
       "vpn": "openvpn",
       "country": "South Africa",
       "city": "Johannesburg",
-      "server_name": "CH-ZA#2",
-      "hostname": "node-za-02.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "79.135.104.24"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "South Africa",
-      "city": "Johannesburg",
-      "server_name": "CH-ZA#2",
-      "hostname": "node-za-02.protonvpn.net",
-      "wgpubkey": "1h8FnAD81TOAUrOdslmvS9v2LbzXcQscVMKwtX7zOAU=",
-      "secure_core": true,
-      "ips": [
-        "79.135.104.24"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "South Africa",
-      "city": "Johannesburg",
       "server_name": "ZA#1",
       "hostname": "za-03.protonvpn.net",
       "tcp": true,
@@ -18694,56 +18939,6 @@
       "stream": true,
       "ips": [
         "188.214.158.34"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "South Africa",
-      "city": "Johannesburg",
-      "server_name": "ZA#25",
-      "hostname": "node-za-02.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "port_forward": true,
-      "ips": [
-        "178.249.212.163"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "South Africa",
-      "city": "Johannesburg",
-      "server_name": "ZA#25",
-      "hostname": "node-za-02.protonvpn.net",
-      "wgpubkey": "1h8FnAD81TOAUrOdslmvS9v2LbzXcQscVMKwtX7zOAU=",
-      "port_forward": true,
-      "ips": [
-        "178.249.212.163"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "South Africa",
-      "city": "Johannesburg",
-      "server_name": "ZA#36",
-      "hostname": "node-za-03.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "stream": true,
-      "ips": [
-        "196.197.28.130"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "South Africa",
-      "city": "Johannesburg",
-      "server_name": "ZA#36",
-      "hostname": "node-za-03.protonvpn.net",
-      "wgpubkey": "d7pHvygRIG3UQLZiUM0yj0mv8BBPl6irs6P4ZEwYnBA=",
-      "stream": true,
-      "ips": [
-        "196.197.28.130"
       ]
     },
     {
@@ -19335,25 +19530,25 @@
       "vpn": "openvpn",
       "country": "Spain",
       "city": "Madrid",
-      "server_name": "IS-ES#3",
-      "hostname": "node-es-05.protonvpn.net",
+      "server_name": "IS-ES#2",
+      "hostname": "node-es-04.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.158.149"
+        "185.159.158.148"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Spain",
       "city": "Madrid",
-      "server_name": "IS-ES#3",
-      "hostname": "node-es-05.protonvpn.net",
-      "wgpubkey": "We2ZxSzO//srj1br7S2+o8d14qegEf4PKdqKJ46N+34=",
+      "server_name": "IS-ES#2",
+      "hostname": "node-es-04.protonvpn.net",
+      "wgpubkey": "roOsz9dJeKKVt6E3EIEKXQfZsmhSfsqOceZWiuGLIgg=",
       "secure_core": true,
       "ips": [
-        "185.159.158.149"
+        "185.159.158.148"
       ]
     },
     {
@@ -20221,6 +20416,141 @@
       "ips": [
         "37.120.137.226",
         "2a0d:5600:23:6::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1179",
+      "hostname": "node-ch-58.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.247"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1179",
+      "hostname": "node-ch-58.protonvpn.net",
+      "wgpubkey": "nigdr4qlQUDUVWrGQvkpjhQm8UZNFbtiijkcp2gDd3s=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.247"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1217",
+      "hostname": "node-ch-59.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.248"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1217",
+      "hostname": "node-ch-59.protonvpn.net",
+      "wgpubkey": "9/ANNiL0wOELPfqP8X7uyj++pzxbALX95r+/TLC1rm0=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.248"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1257",
+      "hostname": "node-ch-60.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.249"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1257",
+      "hostname": "node-ch-60.protonvpn.net",
+      "wgpubkey": "EcP9CWThPg5FhqUTBD0EIbke2JMHYfzV8Z+RpquTSGQ=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.249"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1297",
+      "hostname": "node-ch-57.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.246"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1297",
+      "hostname": "node-ch-57.protonvpn.net",
+      "wgpubkey": "ds3YVcKMti1xpY6Im1//OV2KPEPKU3UOIPcfhGJ4oxI=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.246"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1337",
+      "hostname": "node-ch-56.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.245"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH#1337",
+      "hostname": "node-ch-56.protonvpn.net",
+      "wgpubkey": "cnYxdETFQxh1N8ESLR0nD/ues/oKwI55XN8bmm2tIBA=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "89.222.96.245"
       ]
     },
     {
@@ -21115,6 +21445,31 @@
       "vpn": "openvpn",
       "country": "Switzerland",
       "city": "Zurich",
+      "server_name": "CH-FREE#10",
+      "hostname": "node-ch-51.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "free": true,
+      "ips": [
+        "135.136.39.2"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "server_name": "CH-FREE#10",
+      "hostname": "node-ch-51.protonvpn.net",
+      "wgpubkey": "1WO+SU1kJCYR5ZWBVK/M7bNsvz1HWIFlq/xafhDqHnk=",
+      "free": true,
+      "ips": [
+        "135.136.39.2"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Switzerland",
+      "city": "Zurich",
       "server_name": "CH-FREE#3",
       "hostname": "node-ch-11.protonvpn.net",
       "tcp": true,
@@ -21246,6 +21601,31 @@
       "vpn": "openvpn",
       "country": "Taiwan",
       "city": "Taichung",
+      "server_name": "CH-TW#1",
+      "hostname": "node-tw-03.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "62.169.136.141"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Taiwan",
+      "city": "Taichung",
+      "server_name": "CH-TW#1",
+      "hostname": "node-tw-03.protonvpn.net",
+      "wgpubkey": "4YvW6/5LP4g/WmaLc1EDfOno+IyN6r+87gQEqGz2Gz4=",
+      "secure_core": true,
+      "ips": [
+        "62.169.136.141"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Taiwan",
+      "city": "Taichung",
       "server_name": "TW#13",
       "hostname": "node-tw-03.protonvpn.net",
       "tcp": true,
@@ -21263,31 +21643,6 @@
       "wgpubkey": "4YvW6/5LP4g/WmaLc1EDfOno+IyN6r+87gQEqGz2Gz4=",
       "ips": [
         "2.58.241.66"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Taiwan",
-      "city": "Taipei",
-      "server_name": "CH-TW#2",
-      "hostname": "node-tw-03.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.141"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Taiwan",
-      "city": "Taipei",
-      "server_name": "CH-TW#2",
-      "hostname": "node-tw-03.protonvpn.net",
-      "wgpubkey": "4YvW6/5LP4g/WmaLc1EDfOno+IyN6r+87gQEqGz2Gz4=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.141"
       ]
     },
     {
@@ -21427,32 +21782,32 @@
       "vpn": "openvpn",
       "country": "Thailand",
       "city": "Bangkok",
-      "server_name": "CH-TH#3",
+      "server_name": "CH-TH#1",
       "hostname": "node-th-02.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "62.169.136.13"
+        "79.135.104.96"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "Thailand",
       "city": "Bangkok",
-      "server_name": "CH-TH#3",
+      "server_name": "CH-TH#1",
       "hostname": "node-th-02.protonvpn.net",
       "wgpubkey": "g8TJ1UuDPkuddHzTPWY5ANq2nLm7SDHNEq32iWMDxD8=",
       "secure_core": true,
       "ips": [
-        "62.169.136.13"
+        "79.135.104.96"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "Thailand",
       "city": "Bangkok",
-      "server_name": "IS-TH#2",
+      "server_name": "IS-TH#1",
       "hostname": "node-th-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -21465,7 +21820,7 @@
       "vpn": "wireguard",
       "country": "Thailand",
       "city": "Bangkok",
-      "server_name": "IS-TH#2",
+      "server_name": "IS-TH#1",
       "hostname": "node-th-01.protonvpn.net",
       "wgpubkey": "N4vu5ZFsvf3nbKAYnwwXvqeDwxrYOXZKbTSdknB9a1w=",
       "secure_core": true,
@@ -21527,6 +21882,35 @@
       "ips": [
         "130.195.242.2",
         "2a0d:5600:99:1::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Thailand",
+      "city": "Bangkok",
+      "server_name": "TH#37",
+      "hostname": "node-th-03.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "128.1.8.2",
+        "2602:ffe4:c0a:3007::10"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "Thailand",
+      "city": "Bangkok",
+      "server_name": "TH#37",
+      "hostname": "node-th-03.protonvpn.net",
+      "wgpubkey": "k4LHvdoI19pUtgBF26oNTIyGMGv41UcbcoBcDiHdODM=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "128.1.8.2",
+        "2602:ffe4:c0a:3007::10"
       ]
     },
     {
@@ -21824,32 +22208,7 @@
       "vpn": "openvpn",
       "country": "Ukraine",
       "city": "Kyiv",
-      "server_name": "CH-UA#2",
-      "hostname": "node-ua-02.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.60"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "Ukraine",
-      "city": "Kyiv",
-      "server_name": "CH-UA#2",
-      "hostname": "node-ua-02.protonvpn.net",
-      "wgpubkey": "eqjhoqO6K1nLiej026+RkpSTHloVrOHLlMQaB0Tl5GM=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.60"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Ukraine",
-      "city": "Kyiv",
-      "server_name": "CH-UA#2",
+      "server_name": "CH-UA#3",
       "hostname": "node-ua-03.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -21862,7 +22221,7 @@
       "vpn": "wireguard",
       "country": "Ukraine",
       "city": "Kyiv",
-      "server_name": "CH-UA#2",
+      "server_name": "CH-UA#3",
       "hostname": "node-ua-03.protonvpn.net",
       "wgpubkey": "BTwnvm0OR6IzwefZlzTgJMn8NhISk8DtczUk7P74NH8=",
       "secure_core": true,
@@ -22123,7 +22482,7 @@
       "vpn": "openvpn",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "server_name": "SE-AE#2",
+      "server_name": "SE-AE#1",
       "hostname": "node-ae-04.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -22136,7 +22495,7 @@
       "vpn": "wireguard",
       "country": "United Arab Emirates",
       "city": "Dubai",
-      "server_name": "SE-AE#2",
+      "server_name": "SE-AE#1",
       "hostname": "node-ae-04.protonvpn.net",
       "wgpubkey": "fHSz7nXioLz6qt+AoapT4ylVEkHTYpafdELZUmg4W3I=",
       "secure_core": true,
@@ -22310,75 +22669,75 @@
       "vpn": "openvpn",
       "country": "United Kingdom",
       "city": "London",
-      "server_name": "CH-UK#5",
-      "hostname": "node-uk-21.protonvpn.net",
+      "server_name": "CH-UK#3",
+      "hostname": "node-uk-18.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "79.135.104.43"
+        "62.169.136.229"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "United Kingdom",
       "city": "London",
-      "server_name": "CH-UK#5",
-      "hostname": "node-uk-21.protonvpn.net",
-      "wgpubkey": "DgzYjQOQBgtBFUeyj3bVXpzl0qZE1I3/rk/IDS1b8kg=",
+      "server_name": "CH-UK#3",
+      "hostname": "node-uk-18.protonvpn.net",
+      "wgpubkey": "7tEhXa2x1eKGbPevwzPjo5u5HLshPxwkofSII9y0v2c=",
       "secure_core": true,
       "ips": [
-        "79.135.104.43"
+        "62.169.136.229"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United Kingdom",
       "city": "London",
-      "server_name": "IS-UK#6",
-      "hostname": "node-uk-19.protonvpn.net",
+      "server_name": "IS-UK#5",
+      "hostname": "node-uk-16.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.158.223"
+        "185.159.158.216"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "United Kingdom",
       "city": "London",
-      "server_name": "IS-UK#6",
-      "hostname": "node-uk-19.protonvpn.net",
-      "wgpubkey": "uIYz5QpWqSNGRSJw0m4Py3eHR1dXQPb95sIKV8KaEC4=",
+      "server_name": "IS-UK#5",
+      "hostname": "node-uk-16.protonvpn.net",
+      "wgpubkey": "WbRD+D0sEqI7tlTIycY4QVlSgv3zPWCWmx0Z+UA08gI=",
       "secure_core": true,
       "ips": [
-        "185.159.158.223"
+        "185.159.158.216"
       ]
     },
     {
       "vpn": "openvpn",
       "country": "United Kingdom",
       "city": "London",
-      "server_name": "SE-UK#6",
-      "hostname": "node-uk-29.protonvpn.net",
+      "server_name": "SE-UK#2",
+      "hostname": "node-uk-09.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.156.140"
+        "185.159.156.122"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "United Kingdom",
       "city": "London",
-      "server_name": "SE-UK#6",
-      "hostname": "node-uk-29.protonvpn.net",
-      "wgpubkey": "tfO3E5NaGJZgUzZ/M6dfsPGlpC08UeHGRo2iYRBO+GQ=",
+      "server_name": "SE-UK#2",
+      "hostname": "node-uk-09.protonvpn.net",
+      "wgpubkey": "lV7oTc0YRiXHOWTm6qMGIVargMQEXw5xAgS4T9WWlyo=",
       "secure_core": true,
       "ips": [
-        "185.159.156.140"
+        "185.159.156.122"
       ]
     },
     {
@@ -23121,6 +23480,64 @@
       "vpn": "openvpn",
       "country": "United Kingdom",
       "city": "Manchester",
+      "server_name": "UK#231",
+      "hostname": "node-uk-20.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "146.70.181.34",
+        "2001:ac8:8b:55::10"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United Kingdom",
+      "city": "Manchester",
+      "server_name": "UK#231",
+      "hostname": "node-uk-20.protonvpn.net",
+      "wgpubkey": "rASRjr/WnYDqR/aW824X2KfIxBIdS5nXQgnKly0TmBo=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "146.70.181.34",
+        "2001:ac8:8b:55::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United Kingdom",
+      "city": "Manchester",
+      "server_name": "UK#423",
+      "hostname": "node-uk-14.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "146.70.133.130",
+        "2001:ac8:8b:2f::10"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United Kingdom",
+      "city": "Manchester",
+      "server_name": "UK#423",
+      "hostname": "node-uk-14.protonvpn.net",
+      "wgpubkey": "SrT34F0BbJq2U7v8/1V1MRFUMnn7YixbhWUN01xnF2Q=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "146.70.133.130",
+        "2001:ac8:8b:2f::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United Kingdom",
+      "city": "Manchester",
       "server_name": "UK#959",
       "hostname": "node-uk-42.protonvpn.net",
       "tcp": true,
@@ -23428,25 +23845,50 @@
       "vpn": "openvpn",
       "country": "United States",
       "city": "Atlanta",
-      "server_name": "SE-US#30",
-      "hostname": "node-us-314.protonvpn.net",
+      "server_name": "CH-US#56",
+      "hostname": "node-us-316.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.156.143"
+        "79.135.104.102"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "United States",
       "city": "Atlanta",
-      "server_name": "SE-US#30",
-      "hostname": "node-us-314.protonvpn.net",
-      "wgpubkey": "vsquyHHSbv76cOqCMZCREGur05Mp5XM0lbCAzrGDs2w=",
+      "server_name": "CH-US#56",
+      "hostname": "node-us-316.protonvpn.net",
+      "wgpubkey": "vrQlzOff8/CWCDVaesXMZLfQaOE4qrdY2BJUjWeRHyA=",
       "secure_core": true,
       "ips": [
-        "185.159.156.143"
+        "79.135.104.102"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Atlanta",
+      "server_name": "SE-US#34",
+      "hostname": "node-us-328.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "secure_core": true,
+      "ips": [
+        "185.159.156.156"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Atlanta",
+      "server_name": "SE-US#34",
+      "hostname": "node-us-328.protonvpn.net",
+      "wgpubkey": "6z8YI8d9MQSp0Wald17JMADTNkIRVoc1ODrENTqW5EE=",
+      "secure_core": true,
+      "ips": [
+        "185.159.156.156"
       ]
     },
     {
@@ -24241,6 +24683,60 @@
       "vpn": "openvpn",
       "country": "United States",
       "city": "Boston",
+      "server_name": "US-MA#240",
+      "hostname": "node-us-558.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.135"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#240",
+      "hostname": "node-us-558.protonvpn.net",
+      "wgpubkey": "YRirpEASwCRflalTpf36W+FOfXNF+VAFcfJqkLJk8yc=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.135"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#280",
+      "hostname": "node-us-559.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.134"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#280",
+      "hostname": "node-us-559.protonvpn.net",
+      "wgpubkey": "OAwo2ypGf7fZ/ZKa6EV3lPlIwR6mj5OXMwfAZ9pg9j4=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.134"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Boston",
       "server_name": "US-MA#29",
       "hostname": "node-us-318.protonvpn.net",
       "tcp": true,
@@ -24262,6 +24758,87 @@
       "port_forward": true,
       "ips": [
         "79.127.160.158"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#320",
+      "hostname": "node-us-560.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.132"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#320",
+      "hostname": "node-us-560.protonvpn.net",
+      "wgpubkey": "6cZtkO4XDtLnCG6lkeSKP7vrtJfKlEQ2U7PGkZvZXTc=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.132"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#360",
+      "hostname": "node-us-561.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.133"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#360",
+      "hostname": "node-us-561.protonvpn.net",
+      "wgpubkey": "idYxQM33Fky5GKxf1RZdHbfAZJ9q8jeaQvGKUqsquU8=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.133"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#400",
+      "hostname": "node-us-562.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.136"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Boston",
+      "server_name": "US-MA#400",
+      "hostname": "node-us-562.protonvpn.net",
+      "wgpubkey": "MJIphK9/rUTt7iPm/v88jURrwpe6GlpHZHgbiM5kgyA=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "62.93.176.136"
       ]
     },
     {
@@ -26104,31 +26681,6 @@
       "vpn": "openvpn",
       "country": "United States",
       "city": "Denver",
-      "server_name": "US-CO#21-TOR",
-      "hostname": "us-co-21-tor.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "tor": true,
-      "ips": [
-        "84.17.63.17"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "United States",
-      "city": "Denver",
-      "server_name": "US-CO#21-TOR",
-      "hostname": "us-co-21-tor.protonvpn.net",
-      "wgpubkey": "wKzdG/orqK8ZHgBUaIB6RvxjuZvV2s58e+Palmqx1Co=",
-      "tor": true,
-      "ips": [
-        "84.17.63.17"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "United States",
-      "city": "Denver",
       "server_name": "US-CO#215",
       "hostname": "node-us-362.protonvpn.net",
       "tcp": true,
@@ -26730,25 +27282,25 @@
       "vpn": "openvpn",
       "country": "United States",
       "city": "Los Angeles",
-      "server_name": "IS-US#53",
-      "hostname": "node-us-387.protonvpn.net",
+      "server_name": "IS-US#37",
+      "hostname": "node-us-358.protonvpn.net",
       "tcp": true,
       "udp": true,
       "secure_core": true,
       "ips": [
-        "185.159.158.163"
+        "185.159.158.82"
       ]
     },
     {
       "vpn": "wireguard",
       "country": "United States",
       "city": "Los Angeles",
-      "server_name": "IS-US#53",
-      "hostname": "node-us-387.protonvpn.net",
-      "wgpubkey": "Az021MwJA2cczjrXE+NtxVsQaVq2apEkmccB6iE7RzU=",
+      "server_name": "IS-US#37",
+      "hostname": "node-us-358.protonvpn.net",
+      "wgpubkey": "4RIMi9mxTfEEbBIboH6H4RuRCijeMUms3QPMdhgJACI=",
       "secure_core": true,
       "ips": [
-        "185.159.158.163"
+        "185.159.158.82"
       ]
     },
     {
@@ -28110,31 +28662,6 @@
       "vpn": "openvpn",
       "country": "United States",
       "city": "Miami",
-      "server_name": "CH-US#10",
-      "hostname": "node-us-178.protonvpn.net",
-      "tcp": true,
-      "udp": true,
-      "secure_core": true,
-      "ips": [
-        "62.169.136.215"
-      ]
-    },
-    {
-      "vpn": "wireguard",
-      "country": "United States",
-      "city": "Miami",
-      "server_name": "CH-US#10",
-      "hostname": "node-us-178.protonvpn.net",
-      "wgpubkey": "sr/YwNGtQzjEi4eJ5fwswkFxuh2Au6NKN5MzUiWV9FY=",
-      "secure_core": true,
-      "ips": [
-        "62.169.136.215"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "United States",
-      "city": "Miami",
       "server_name": "US-FL#1",
       "hostname": "node-us-229.protonvpn.net",
       "tcp": true,
@@ -28728,6 +29255,33 @@
       "vpn": "openvpn",
       "country": "United States",
       "city": "Miami",
+      "server_name": "US-FREE#106",
+      "hostname": "node-us-336.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "free": true,
+      "ips": [
+        "138.199.50.134",
+        "2a02:6ea0:cc02:5516::10"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Miami",
+      "server_name": "US-FREE#106",
+      "hostname": "node-us-336.protonvpn.net",
+      "wgpubkey": "/iPQhCh0/kEzS60D5ysFOQHSyUAFV9sx77AckhzA9Xw=",
+      "free": true,
+      "ips": [
+        "138.199.50.134",
+        "2a02:6ea0:cc02:5516::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Miami",
       "server_name": "US-FREE#115",
       "hostname": "node-us-462.protonvpn.net",
       "tcp": true,
@@ -28955,6 +29509,31 @@
       "ips": [
         "138.199.52.193",
         "2a02:6ea0:c412:2408::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "New York",
+      "server_name": "US-FREE#162",
+      "hostname": "node-us-581.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "free": true,
+      "ips": [
+        "170.23.105.109"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "New York",
+      "server_name": "US-FREE#162",
+      "hostname": "node-us-581.protonvpn.net",
+      "wgpubkey": "pnEayWo4L0ll9LIJ8WstEKhJFSDGpY5ef9driX1vITc=",
+      "free": true,
+      "ips": [
+        "170.23.105.109"
       ]
     },
     {
@@ -30669,6 +31248,35 @@
       "vpn": "openvpn",
       "country": "United States",
       "city": "Seattle",
+      "server_name": "US-WA#274",
+      "hostname": "node-us-423.protonvpn.net",
+      "tcp": true,
+      "udp": true,
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "149.40.51.229",
+        "2a02:6ea0:d802:6229::10"
+      ]
+    },
+    {
+      "vpn": "wireguard",
+      "country": "United States",
+      "city": "Seattle",
+      "server_name": "US-WA#274",
+      "hostname": "node-us-423.protonvpn.net",
+      "wgpubkey": "RA9Cz/kgxCVJXH8Iys6F9u4Tq73+G9yrFggtygbfRT4=",
+      "stream": true,
+      "port_forward": true,
+      "ips": [
+        "149.40.51.229",
+        "2a02:6ea0:d802:6229::10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United States",
+      "city": "Seattle",
       "server_name": "US-WA#304",
       "hostname": "node-us-424.protonvpn.net",
       "tcp": true,
@@ -31630,7 +32238,7 @@
       "vpn": "openvpn",
       "country": "Vietnam",
       "city": "Hanoi",
-      "server_name": "SE-VN#1",
+      "server_name": "SE-VN#2",
       "hostname": "node-vn-01.protonvpn.net",
       "tcp": true,
       "udp": true,
@@ -31643,7 +32251,7 @@
       "vpn": "wireguard",
       "country": "Vietnam",
       "city": "Hanoi",
-      "server_name": "SE-VN#1",
+      "server_name": "SE-VN#2",
       "hostname": "node-vn-01.protonvpn.net",
       "wgpubkey": "NfKOMtk2fuDycbQXv36yk5mfdgDA8/8SN6amCdFrKxQ=",
       "secure_core": true,
