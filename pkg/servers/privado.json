@@ -1,12 +1,13 @@
 {
   "version": 6,
-  "timestamp": 1796411508,
+  "timestamp": 1798800881,
   "servers": [
     {
       "vpn": "openvpn",
       "country": "Albania",
       "city": "Tirana",
       "hostname": "tia-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.245.40"
@@ -17,6 +18,7 @@
       "country": "Argentina",
       "city": "Buenos Aires",
       "hostname": "eze-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.32"
@@ -26,7 +28,19 @@
       "vpn": "openvpn",
       "country": "Australia",
       "city": "Sydney",
+      "hostname": "syd-012.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "85.12.5.128"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Australia",
+      "city": "Sydney",
       "hostname": "syd-013.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.144"
@@ -37,6 +51,7 @@
       "country": "Austria",
       "city": "Vienna",
       "hostname": "vie-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.192"
@@ -47,6 +62,7 @@
       "country": "Austria",
       "city": "Vienna",
       "hostname": "vie-007.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.201"
@@ -57,6 +73,7 @@
       "country": "Belgium",
       "city": "Brussels",
       "hostname": "bru-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.80"
@@ -67,6 +84,7 @@
       "country": "Belgium",
       "city": "Brussels",
       "hostname": "bru-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.128"
@@ -77,6 +95,7 @@
       "country": "Brazil",
       "city": "Sao Paulo",
       "hostname": "gru-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.48"
@@ -87,6 +106,7 @@
       "country": "Bulgaria",
       "city": "Sofia",
       "hostname": "sof-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.192"
@@ -97,6 +117,7 @@
       "country": "Canada",
       "city": "Montreal",
       "hostname": "yul-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.29.32"
@@ -107,6 +128,7 @@
       "country": "Canada",
       "city": "Montreal",
       "hostname": "yul-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.29.42"
@@ -117,6 +139,7 @@
       "country": "Canada",
       "city": "Toronto",
       "hostname": "yyz-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.31.128"
@@ -127,6 +150,7 @@
       "country": "Canada",
       "city": "Toronto",
       "hostname": "yyz-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.31.144"
@@ -137,6 +161,7 @@
       "country": "Canada",
       "city": "Vancouver",
       "hostname": "yvr-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.29.96"
@@ -147,6 +172,7 @@
       "country": "Canada",
       "city": "Vancouver",
       "hostname": "yvr-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.29.103"
@@ -156,17 +182,8 @@
       "vpn": "openvpn",
       "country": "Czech Republic",
       "city": "Prague",
-      "hostname": "gw8.philosophyhq.org",
-      "udp": true,
-      "ips": [
-        "91.148.247.236"
-      ]
-    },
-    {
-      "vpn": "openvpn",
-      "country": "Czech Republic",
-      "city": "Prague",
       "hostname": "prg-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.16"
@@ -177,6 +194,7 @@
       "country": "Czech Republic",
       "city": "Prague",
       "hostname": "prg-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.23"
@@ -187,6 +205,7 @@
       "country": "Denmark",
       "city": "Copenhagen",
       "hostname": "cph-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.112"
@@ -197,6 +216,7 @@
       "country": "Denmark",
       "city": "Copenhagen",
       "hostname": "cph-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.160"
@@ -207,6 +227,7 @@
       "country": "Finland",
       "city": "Helsinki",
       "hostname": "hel-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.208"
@@ -217,6 +238,7 @@
       "country": "Finland",
       "city": "Helsinki",
       "hostname": "hel-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.215"
@@ -227,6 +249,7 @@
       "country": "France",
       "city": "Paris",
       "hostname": "cdg-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.128"
@@ -237,6 +260,7 @@
       "country": "France",
       "city": "Paris",
       "hostname": "cdg-007.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.134"
@@ -247,6 +271,7 @@
       "country": "Germany",
       "city": "Berlin",
       "hostname": "ber-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.64"
@@ -257,6 +282,7 @@
       "country": "Germany",
       "city": "Berlin",
       "hostname": "ber-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.80"
@@ -267,6 +293,7 @@
       "country": "Germany",
       "city": "Berlin",
       "hostname": "ber-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.75"
@@ -277,6 +304,7 @@
       "country": "Germany",
       "city": "Berlin",
       "hostname": "ber-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.90"
@@ -287,6 +315,7 @@
       "country": "Germany",
       "city": "Frankfurt",
       "hostname": "fra-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.237.4"
@@ -297,6 +326,7 @@
       "country": "Germany",
       "city": "Frankfurt",
       "hostname": "fra-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.237.21"
@@ -307,6 +337,7 @@
       "country": "Germany",
       "city": "Frankfurt",
       "hostname": "fra-011.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.237.38"
@@ -317,6 +348,7 @@
       "country": "Germany",
       "city": "Frankfurt",
       "hostname": "gw6.heyjcd.com",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.6"
@@ -327,6 +359,7 @@
       "country": "Germany",
       "city": "Frankfurt",
       "hostname": "webdev420.mechanicalmen.org",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.7"
@@ -337,6 +370,7 @@
       "country": "Greece",
       "city": "Athens",
       "hostname": "ath-011.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.144"
@@ -347,6 +381,7 @@
       "country": "Greece",
       "city": "Athens",
       "hostname": "ath-012.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.148"
@@ -357,6 +392,7 @@
       "country": "Greece",
       "city": "Athens",
       "hostname": "ath-013.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.48"
@@ -367,6 +403,7 @@
       "country": "Hong Kong, SAR China",
       "city": "Hong Kong",
       "hostname": "hkg-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.48"
@@ -377,6 +414,7 @@
       "country": "Hong Kong, SAR China",
       "city": "Hong Kong",
       "hostname": "hkg-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.56"
@@ -387,6 +425,7 @@
       "country": "Hungary",
       "city": "Budapest",
       "hostname": "bud-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.24"
@@ -397,6 +436,7 @@
       "country": "Iceland",
       "city": "Reykjavik",
       "hostname": "rkv-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.160"
@@ -407,6 +447,7 @@
       "country": "Iceland",
       "city": "Reykjavik",
       "hostname": "rkv-007.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.167"
@@ -417,6 +458,7 @@
       "country": "India",
       "city": "Mumbai",
       "hostname": "bom-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.64"
@@ -427,6 +469,7 @@
       "country": "India",
       "city": "Mumbai",
       "hostname": "bom-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.71"
@@ -437,6 +480,7 @@
       "country": "India",
       "city": "Mumbai",
       "hostname": "bom-007.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.64"
@@ -447,6 +491,7 @@
       "country": "India",
       "city": "Mumbai",
       "hostname": "bom-008.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.73"
@@ -457,6 +502,7 @@
       "country": "Indonesia",
       "city": "Jakarta",
       "hostname": "cgk-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.224"
@@ -467,6 +513,7 @@
       "country": "Ireland",
       "city": "Dublin",
       "hostname": "dub-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.176"
@@ -477,6 +524,7 @@
       "country": "Ireland",
       "city": "Dublin",
       "hostname": "dub-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.183"
@@ -487,6 +535,7 @@
       "country": "Israel",
       "city": "Jerusalem",
       "hostname": "jrs-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.192"
@@ -497,6 +546,7 @@
       "country": "Israel",
       "city": "Jerusalem",
       "hostname": "jrs-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.199"
@@ -507,6 +557,7 @@
       "country": "Italy",
       "city": "Milan",
       "hostname": "mxp-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.144"
@@ -517,6 +568,7 @@
       "country": "Italy",
       "city": "Milan",
       "hostname": "mxp-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.239.152"
@@ -526,7 +578,19 @@
       "vpn": "openvpn",
       "country": "Japan",
       "city": "Tokyo",
+      "hostname": "nrt-011.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "85.12.4.192"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Japan",
+      "city": "Tokyo",
       "hostname": "nrt-012.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.4.201"
@@ -537,6 +601,7 @@
       "country": "Korea (South)",
       "city": "Seoul",
       "hostname": "icn-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.4.128"
@@ -547,6 +612,7 @@
       "country": "Korea (South)",
       "city": "Seoul",
       "hostname": "icn-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.4.136"
@@ -557,6 +623,7 @@
       "country": "Latvia",
       "city": "Riga",
       "hostname": "rix-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.16"
@@ -567,6 +634,7 @@
       "country": "Latvia",
       "city": "Riga",
       "hostname": "rix-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.20"
@@ -577,6 +645,7 @@
       "country": "Malaysia",
       "city": "Kuala Lumpur",
       "hostname": "kul-014.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.96"
@@ -587,6 +656,7 @@
       "country": "Mexico",
       "city": "Mexico City",
       "hostname": "mex-011.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.192"
@@ -596,7 +666,19 @@
       "vpn": "openvpn",
       "country": "Mexico",
       "city": "Mexico City",
+      "hostname": "mex-012.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "85.12.5.199"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Mexico",
+      "city": "Mexico City",
       "hostname": "mex-013.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.206"
@@ -607,6 +689,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-030.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.236.64"
@@ -617,6 +700,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-031.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.236.70"
@@ -627,6 +711,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-032.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.236.76"
@@ -637,6 +722,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-033.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.236.83"
@@ -647,6 +733,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-034.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.245.64"
@@ -657,6 +744,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-035.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.245.70"
@@ -667,6 +755,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-036.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.245.76"
@@ -677,6 +766,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-037.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.245.82"
@@ -687,6 +777,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "ams-089.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.245.125"
@@ -697,6 +788,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "corp86.heyjcd.com",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.247.8"
@@ -707,6 +799,7 @@
       "country": "Netherlands",
       "city": "Amsterdam",
       "hostname": "webdev01.heyjcd.com",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.236.107"
@@ -717,6 +810,7 @@
       "country": "New Zealand",
       "city": "Auckland",
       "hostname": "akl-011.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.4.160"
@@ -727,6 +821,7 @@
       "country": "New Zealand",
       "city": "Auckland",
       "hostname": "akl-012.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.4.168"
@@ -737,6 +832,7 @@
       "country": "Norway",
       "city": "Oslo",
       "hostname": "osl-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.160"
@@ -746,7 +842,19 @@
       "vpn": "openvpn",
       "country": "Philippines",
       "city": "Manila",
+      "hostname": "mnl-005.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "85.12.5.16"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "Philippines",
+      "city": "Manila",
       "hostname": "mnl-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.24"
@@ -757,6 +865,7 @@
       "country": "Poland",
       "city": "Warsaw",
       "hostname": "waw-065.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.246.224"
@@ -767,6 +876,7 @@
       "country": "Portugal",
       "city": "Lisbon",
       "hostname": "lis-008.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.128"
@@ -777,6 +887,7 @@
       "country": "Portugal",
       "city": "Lisbon",
       "hostname": "lis-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.132"
@@ -787,6 +898,7 @@
       "country": "Romania",
       "city": "Bucharest",
       "hostname": "otp-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.176"
@@ -797,6 +909,7 @@
       "country": "Russian Federation",
       "city": "Moscow",
       "hostname": "svo-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.192"
@@ -807,6 +920,7 @@
       "country": "Russian Federation",
       "city": "Moscow",
       "hostname": "svo-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.209"
@@ -817,6 +931,7 @@
       "country": "Serbia",
       "city": "Belgrade",
       "hostname": "beg-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.144"
@@ -827,6 +942,7 @@
       "country": "Serbia",
       "city": "Belgrade",
       "hostname": "beg-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.240.151"
@@ -837,6 +953,7 @@
       "country": "Serbia",
       "city": "Belgrade",
       "hostname": "platform67.mechanicalmen.org",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.247.156"
@@ -847,6 +964,7 @@
       "country": "Singapore",
       "city": "Singapore",
       "hostname": "sin-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.208"
@@ -857,6 +975,7 @@
       "country": "Slovakia",
       "city": "Bratislava",
       "hostname": "bts-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.192"
@@ -867,6 +986,7 @@
       "country": "Slovakia",
       "city": "Bratislava",
       "hostname": "bts-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.199"
@@ -877,6 +997,7 @@
       "country": "Slovenia",
       "city": "Ljubljana",
       "hostname": "lju-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.112"
@@ -887,6 +1008,7 @@
       "country": "South Africa",
       "city": "Johannesburg",
       "hostname": "jnb-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.96"
@@ -897,6 +1019,7 @@
       "country": "South Africa",
       "city": "Johannesburg",
       "hostname": "jnb-011.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.101"
@@ -907,6 +1030,7 @@
       "country": "South Africa",
       "city": "Johannesburg",
       "hostname": "jnb-012.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.106"
@@ -917,6 +1041,7 @@
       "country": "Spain",
       "city": "Madrid",
       "hostname": "mad-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.224"
@@ -927,6 +1052,7 @@
       "country": "Spain",
       "city": "Madrid",
       "hostname": "mad-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.232"
@@ -937,6 +1063,7 @@
       "country": "Sweden",
       "city": "Stockholm",
       "hostname": "arn-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.160"
@@ -947,6 +1074,7 @@
       "country": "Sweden",
       "city": "Stockholm",
       "hostname": "arn-007.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.72.168"
@@ -957,6 +1085,7 @@
       "country": "Switzerland",
       "city": "Zurich",
       "hostname": "zrh-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.80"
@@ -967,6 +1096,7 @@
       "country": "Switzerland",
       "city": "Zurich",
       "hostname": "zrh-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.244.88"
@@ -977,6 +1107,7 @@
       "country": "Taiwan, Republic of China",
       "city": "Taipei",
       "hostname": "tsa-015.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.4.96"
@@ -987,6 +1118,7 @@
       "country": "Taiwan, Republic of China",
       "city": "Taipei",
       "hostname": "tsa-016.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.4.104"
@@ -997,6 +1129,7 @@
       "country": "Thailand",
       "city": "Bangkok",
       "hostname": "bkk-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.80"
@@ -1007,6 +1140,7 @@
       "country": "Thailand",
       "city": "Bangkok",
       "hostname": "bkk-004.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.88"
@@ -1017,6 +1151,7 @@
       "country": "Thailand",
       "city": "Bangkok",
       "hostname": "gw3.heyjcd.com",
+      "tcp": true,
       "udp": true,
       "ips": [
         "85.12.5.108"
@@ -1027,6 +1162,7 @@
       "country": "Turkey",
       "city": "Istanbul",
       "hostname": "ist-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.80"
@@ -1037,6 +1173,7 @@
       "country": "USA",
       "city": "Atlanta",
       "hostname": "atl-008.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.4"
@@ -1047,6 +1184,7 @@
       "country": "USA",
       "city": "Atlanta",
       "hostname": "atl-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.37"
@@ -1057,6 +1195,7 @@
       "country": "USA",
       "city": "Atlanta",
       "hostname": "atl-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.29"
@@ -1067,6 +1206,7 @@
       "country": "USA",
       "city": "Atlanta",
       "hostname": "atl-011.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.56"
@@ -1077,6 +1217,7 @@
       "country": "USA",
       "city": "Chicago",
       "hostname": "ord-093.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.128"
@@ -1087,6 +1228,7 @@
       "country": "USA",
       "city": "Chicago",
       "hostname": "ord-094.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.144"
@@ -1097,6 +1239,7 @@
       "country": "USA",
       "city": "Chicago",
       "hostname": "ord-095.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.160"
@@ -1107,6 +1250,7 @@
       "country": "USA",
       "city": "Chicago",
       "hostname": "ord-096.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.176"
@@ -1117,6 +1261,7 @@
       "country": "USA",
       "city": "Dallas",
       "hostname": "dfw-056.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.60.15"
@@ -1127,6 +1272,7 @@
       "country": "USA",
       "city": "Dallas",
       "hostname": "dfw-059.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.60.30"
@@ -1137,6 +1283,7 @@
       "country": "USA",
       "city": "Dallas",
       "hostname": "dfw-064.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.15.192"
@@ -1146,7 +1293,19 @@
       "vpn": "openvpn",
       "country": "USA",
       "city": "Dallas",
+      "hostname": "dfw-065.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "45.38.15.207"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "USA",
+      "city": "Dallas",
       "hostname": "dfw-067.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.15.237"
@@ -1156,7 +1315,19 @@
       "vpn": "openvpn",
       "country": "USA",
       "city": "Denver",
+      "hostname": "den-017.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "45.38.15.4"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "USA",
+      "city": "Denver",
       "hostname": "den-018.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.15.34"
@@ -1167,6 +1338,7 @@
       "country": "USA",
       "city": "Detroit",
       "hostname": "dtw-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.4"
@@ -1177,6 +1349,7 @@
       "country": "USA",
       "city": "Detroit",
       "hostname": "dtw-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.19"
@@ -1186,7 +1359,19 @@
       "vpn": "openvpn",
       "country": "USA",
       "city": "Los Angeles",
+      "hostname": "devbuild06.philosphyhq.com",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "81.171.62.10"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "USA",
+      "city": "Los Angeles",
       "hostname": "gw12.mechanicalmen.org",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.233"
@@ -1197,6 +1382,7 @@
       "country": "USA",
       "city": "Los Angeles",
       "hostname": "lax-016.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.130"
@@ -1206,7 +1392,19 @@
       "vpn": "openvpn",
       "country": "USA",
       "city": "Los Angeles",
+      "hostname": "lax-017.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "45.38.18.155"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "USA",
+      "city": "Los Angeles",
       "hostname": "lax-018.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.180"
@@ -1217,6 +1415,7 @@
       "country": "USA",
       "city": "Los Angeles",
       "hostname": "lax-019.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.64"
@@ -1227,6 +1426,7 @@
       "country": "USA",
       "city": "Los Angeles",
       "hostname": "lax-020.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.150"
@@ -1237,6 +1437,7 @@
       "country": "USA",
       "city": "Los Angeles",
       "hostname": "lax-021.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.175"
@@ -1247,6 +1448,7 @@
       "country": "USA",
       "city": "Los Angeles",
       "hostname": "lax-028.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "208.70.221.89"
@@ -1257,6 +1459,7 @@
       "country": "USA",
       "city": "Miami",
       "hostname": "mia-007.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.64"
@@ -1267,6 +1470,7 @@
       "country": "USA",
       "city": "Miami",
       "hostname": "mia-008.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.82"
@@ -1277,6 +1481,7 @@
       "country": "USA",
       "city": "New York",
       "hostname": "jfk-067.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.192"
@@ -1287,6 +1492,7 @@
       "country": "USA",
       "city": "New York",
       "hostname": "jfk-068.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.207"
@@ -1297,6 +1503,7 @@
       "country": "USA",
       "city": "New York",
       "hostname": "jfk-069.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.201"
@@ -1307,6 +1514,7 @@
       "country": "USA",
       "city": "New York",
       "hostname": "jfk-070.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.16.217"
@@ -1317,6 +1525,7 @@
       "country": "USA",
       "city": "Portland",
       "hostname": "pdx-033.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.15.128"
@@ -1325,8 +1534,20 @@
     {
       "vpn": "openvpn",
       "country": "USA",
+      "city": "Portland",
+      "hostname": "pdx-034.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "45.38.15.158"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "USA",
       "city": "San Francisco",
       "hostname": "sfo-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.4"
@@ -1337,6 +1558,7 @@
       "country": "USA",
       "city": "San Francisco",
       "hostname": "sfo-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.19"
@@ -1346,7 +1568,19 @@
       "vpn": "openvpn",
       "country": "USA",
       "city": "San Jose",
+      "hostname": "sjc-008.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "45.38.18.32"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "USA",
+      "city": "San Jose",
       "hostname": "sjc-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.18.47"
@@ -1357,6 +1591,7 @@
       "country": "USA",
       "city": "Seattle",
       "hostname": "sea-023.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.15.64"
@@ -1367,6 +1602,7 @@
       "country": "USA",
       "city": "Seattle",
       "hostname": "sea-024.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.15.94"
@@ -1377,6 +1613,7 @@
       "country": "USA",
       "city": "St. Louis",
       "hostname": "stl-005.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.32"
@@ -1387,6 +1624,7 @@
       "country": "USA",
       "city": "St. Louis",
       "hostname": "stl-006.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.47"
@@ -1397,6 +1635,7 @@
       "country": "USA",
       "city": "Washington DC",
       "hostname": "dca-093.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "208.70.222.135"
@@ -1407,6 +1646,7 @@
       "country": "USA",
       "city": "Washington DC",
       "hostname": "dca-096.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.128"
@@ -1417,6 +1657,7 @@
       "country": "USA",
       "city": "Washington DC",
       "hostname": "dca-097.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.161"
@@ -1427,6 +1668,7 @@
       "country": "USA",
       "city": "Washington DC",
       "hostname": "dca-098.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.194"
@@ -1437,6 +1679,7 @@
       "country": "USA",
       "city": "Washington DC",
       "hostname": "dca-099.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "45.38.17.227"
@@ -1447,6 +1690,7 @@
       "country": "Ukraine",
       "city": "Kyiv",
       "hostname": "iev-003.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.248.64"
@@ -1457,6 +1701,7 @@
       "country": "United Kingdom",
       "city": "London",
       "hostname": "gw2.mechanicalmen.org",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.237.188"
@@ -1467,6 +1712,7 @@
       "country": "United Kingdom",
       "city": "London",
       "hostname": "lhr-060.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.30"
@@ -1477,6 +1723,7 @@
       "country": "United Kingdom",
       "city": "London",
       "hostname": "lhr-061.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.37"
@@ -1487,6 +1734,7 @@
       "country": "United Kingdom",
       "city": "London",
       "hostname": "lhr-062.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.44"
@@ -1497,6 +1745,7 @@
       "country": "United Kingdom",
       "city": "London",
       "hostname": "lhr-063.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.51"
@@ -1507,6 +1756,7 @@
       "country": "United Kingdom",
       "city": "London",
       "hostname": "lhr-064.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.58"
@@ -1517,6 +1767,7 @@
       "country": "United Kingdom",
       "city": "London",
       "hostname": "lhr-065.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "81.171.74.65"
@@ -1527,6 +1778,7 @@
       "country": "United Kingdom",
       "city": "Manchester",
       "hostname": "man-009.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.128"
@@ -1537,9 +1789,32 @@
       "country": "United Kingdom",
       "city": "Manchester",
       "hostname": "man-010.vpn.privado.io",
+      "tcp": true,
       "udp": true,
       "ips": [
         "91.148.228.145"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United Kingdom",
+      "city": "Manchester",
+      "hostname": "man-011.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "91.148.228.140"
+      ]
+    },
+    {
+      "vpn": "openvpn",
+      "country": "United Kingdom",
+      "city": "Manchester",
+      "hostname": "man-012.vpn.privado.io",
+      "tcp": true,
+      "udp": true,
+      "ips": [
+        "91.148.228.155"
       ]
     }
   ]
